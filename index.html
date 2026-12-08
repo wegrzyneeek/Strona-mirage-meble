@@ -1,206 +1,23 @@
 <!DOCTYPE html>
-<html lang="pl" class="scroll-smooth">
+<html lang="pl">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mirage Meble | Meble na wymiar Częstochowa, Katowice, Łódź, Warszawa, Wrocław</title>
-  <meta name="description" content="Mirage Meble – projektujemy i wykonujemy meble na wymiar: kuchnie, szafy i kompleksowe zabudowy. Częstochowa, Śląsk, Łódź, Warszawa, Wrocław. Realizacje pod klucz dla klientów prywatnych i firm. Tel. 883 000 798." />
-  <meta name="theme-color" content="#0B231C" />
-
-  <!-- Open Graph -->
-  <meta property="og:title" content="Mirage Meble – Meble na wymiar premium" />
-  <meta property="og:description" content="Kuchnie, szafy i kompleksowe zabudowy na wymiar. Precyzja, materiały premium, realizacja pod klucz." />
-  <meta property="og:type" content="website" />
-  <meta property="og:image" content="img/mirage-plakat.jpg" />
-
-  <!-- Favicon (inline SVG) -->
+  <title>Mirage Meble | Meble na wymiar – Częstochowa, Katowice, Łódź, Warszawa, Wrocław</title>
+  <meta name="description" content="Mirage Meble – projektujemy, produkujemy i montujemy meble na wymiar: kuchnie, szafy, garderoby i zabudowy wnętrz pod klucz. Bezpłatna konsultacja, pomiar i wycena." />
+  <meta name="theme-color" content="#F4F1EC" />
   <link rel="icon" type="image/png" href="img/favicon.png" />
-  <link rel="apple-touch-icon" href="img/favicon.png" />
 
-  <!-- Google Fonts: Cormorant Garamond (nagłówki) + Montserrat (tekst) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mirage Meble – meble na wymiar" />
+  <meta property="og:description" content="Kuchnie, szafy, garderoby i zabudowy wnętrz na wymiar. Od pomiaru po montaż." />
+  <meta property="og:image" content="img/mirage-plakat.jpg" />
+  <meta property="og:locale" content="pl_PL" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
 
-  <!-- Font Awesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer" />
-
-  <!-- Tailwind CSS (CDN) -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            forest: {
-              950: '#07170F',
-              900: '#0B231C', // tło logo – najgłębsza zieleń
-              800: '#0F2A21', // kolor główny – butelkowa zieleń
-              700: '#183B2E',
-              600: '#24503F',
-              500: '#386B57'
-            },
-            cream: {
-              50:  '#FBF9F4',
-              100: '#F3EFE7', // kremowa biel z logo – tło
-              200: '#EFE7D8',
-              300: '#E2D5BE'
-            },
-            copper: {
-              300: '#E3B592',
-              400: '#D49A72',
-              500: '#C68760', // miedź z logo – akcent
-              600: '#A06B47', // ciemniejsza miedź – tekst na kremowym tle
-              700: '#7A4F33'
-            },
-            ink: '#1E2421'
-          },
-          fontFamily: {
-            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
-            sans: ['Montserrat', 'system-ui', 'sans-serif']
-          },
-          letterSpacing: {
-            widest2: '0.3em'
-          }
-        }
-      }
-    };
-  </script>
-
-  <style>
-    :root {
-      --forest: #0F2A21;
-      --forest-dark: #0B231C;
-      --cream: #F3EFE7;
-      --copper: #C68760;
-      --copper-light: #D49A72;
-    }
-
-    html { scroll-padding-top: 88px; }
-    body { font-family: 'Montserrat', system-ui, sans-serif; background: var(--cream); color: #1E2421; -webkit-font-smoothing: antialiased; }
-
-    ::selection { background: var(--copper); color: #fff; }
-
-    /* Scrollbar */
-    ::-webkit-scrollbar { width: 10px; }
-    ::-webkit-scrollbar-track { background: var(--forest-dark); }
-    ::-webkit-scrollbar-thumb { background: var(--copper); border-radius: 10px; border: 2px solid var(--forest-dark); }
-
-    /* Nawigacja */
-    #navbar { transition: background-color .4s ease, padding .4s ease, box-shadow .4s ease; }
-    #navbar.scrolled { background-color: rgba(11, 31, 25, .94); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); padding-top: .75rem; padding-bottom: .75rem; box-shadow: 0 10px 30px -10px rgba(0,0,0,.4); }
-    .nav-link { position: relative; }
-    .nav-link::after { content: ''; position: absolute; left: 0; bottom: -6px; width: 0; height: 1px; background: var(--copper); transition: width .35s ease; }
-    .nav-link:hover::after, .nav-link.active::after { width: 100%; }
-    .nav-link.active { color: var(--copper-light); }
-
-    /* Hero */
-    .hero-img { transform: scale(1.06); animation: heroZoom 18s ease-out forwards; }
-    @keyframes heroZoom { to { transform: scale(1); } }
-    .hero-fade { background: linear-gradient(180deg, rgba(11,35,28,.88) 0%, rgba(11,35,28,.78) 55%, rgba(11,35,28,.95) 100%); }
-    @media (min-width: 1024px) {
-      .hero-fade { background: linear-gradient(90deg, #0B231C 0%, rgba(11,35,28,.92) 18%, rgba(11,35,28,.55) 42%, rgba(11,35,28,.08) 72%, rgba(11,35,28,0) 100%), linear-gradient(0deg, rgba(11,35,28,.5), transparent 30%); }
-    }
-    /* Panel drewna (orzech) */
-    .wood-panel { background:
-        repeating-linear-gradient(90deg, rgba(0,0,0,.10) 0 1px, transparent 1px 7px),
-        repeating-linear-gradient(88deg, rgba(255,214,170,.07) 0 2px, transparent 2px 13px),
-        linear-gradient(90deg, #5A3B25, #7A5134 35%, #6A4630 60%, #8A5D3C 85%, #5E3E28); }
-    .btn-frame { transition: background-color .3s ease, transform .3s ease; }
-    .btn-frame:hover { background: rgba(198,135,96,.14); transform: translateY(-2px); }
-
-    /* Tekstura „słojów drewna” – subtelny akcent */
-    .grain { background-image: repeating-linear-gradient(100deg, rgba(198,135,96,.05) 0 2px, transparent 2px 9px); }
-
-    /* Linia ozdobna */
-    .ornament { display: inline-flex; align-items: center; gap: .75rem; }
-    .ornament::before, .ornament::after { content: ''; width: 36px; height: 1px; background: currentColor; opacity: .7; }
-    .ornament-left::after { display: none; }
-
-    /* Przyciski */
-    .btn-copper { background: linear-gradient(135deg, #D49A72, #C68760 55%, #A06B47); transition: transform .3s ease, box-shadow .3s ease, filter .3s ease; }
-    .btn-copper:hover { transform: translateY(-2px); box-shadow: 0 15px 30px -10px rgba(198,135,96,.6); filter: brightness(1.05); }
-    .btn-outline { transition: all .3s ease; }
-    .btn-outline:hover { background: rgba(248,244,236,.1); border-color: var(--copper-light); color: var(--copper-light); }
-
-    /* Animacje przy przewijaniu */
-    .reveal { opacity: 0; transform: translateY(40px); transition: opacity .9s cubic-bezier(.2,.65,.3,1), transform .9s cubic-bezier(.2,.65,.3,1); }
-    .reveal.visible { opacity: 1; transform: none; }
-    .reveal-delay-1 { transition-delay: .12s; }
-    .reveal-delay-2 { transition-delay: .24s; }
-    .reveal-delay-3 { transition-delay: .36s; }
-    @media (prefers-reduced-motion: reduce) {
-      .reveal { opacity: 1; transform: none; transition: none; }
-      .hero-img { animation: none; transform: none; }
-      html { scroll-behavior: auto; }
-    }
-
-    /* Karty oferty */
-    .offer-card { transition: transform .5s ease, box-shadow .5s ease; }
-    .offer-card:hover { transform: translateY(-8px); box-shadow: 0 30px 60px -25px rgba(11,35,28,.45); }
-    .offer-card img { transition: transform 1.2s ease; }
-    .offer-card:hover img { transform: scale(1.07); }
-
-    /* Portfolio */
-    .portfolio-item { overflow: hidden; cursor: pointer; }
-    .portfolio-item img { transition: transform 1s ease, filter .6s ease; }
-    .portfolio-item:hover img { transform: scale(1.08); filter: brightness(.65); }
-    .portfolio-caption { opacity: 0; transform: translateY(20px); transition: all .5s ease; }
-    .portfolio-item:hover .portfolio-caption, .portfolio-item:focus-visible .portfolio-caption { opacity: 1; transform: none; }
-    @media (hover: none) { .portfolio-caption { opacity: 1; transform: none; } .portfolio-item img { filter: brightness(.8); } }
-    .filter-btn.active { background: var(--forest); color: var(--cream); border-color: var(--forest); }
-    .portfolio-item.hide { display: none; }
-
-    /* Fallback, gdy zdjęcie się nie wczyta */
-    img.img-fallback { background: linear-gradient(135deg, #1D4537, #14332A 60%, #7F5532); }
-
-    /* Lightbox */
-    #lightbox { transition: opacity .4s ease; }
-    #lightbox.open { opacity: 1; pointer-events: auto; }
-
-    /* Opinie */
-    .review-card { transition: transform .4s ease, box-shadow .4s ease; }
-    .review-card:hover { transform: translateY(-6px); box-shadow: 0 25px 50px -20px rgba(11,35,28,.3); }
-    .reviews-track { scroll-snap-type: x mandatory; scrollbar-width: none; }
-    .reviews-track::-webkit-scrollbar { display: none; }
-    .reviews-track > * { scroll-snap-align: start; }
-
-    /* Formularz */
-    .field { position: relative; }
-    .field input, .field textarea, .field select { width: 100%; background: transparent; border: 0; border-bottom: 1px solid rgba(248,244,236,.25); padding: 1.4rem 0 .6rem; color: #F8F4EC; outline: none; transition: border-color .3s ease; font-size: .95rem; }
-    .field select { appearance: none; -webkit-appearance: none; cursor: pointer; }
-    .field select option { color: #1E2421; }
-    .field label { position: absolute; left: 0; top: 1.3rem; color: rgba(248,244,236,.55); font-size: .9rem; pointer-events: none; transition: all .25s ease; }
-    .field input:focus, .field textarea:focus, .field select:focus { border-color: var(--copper); }
-    .field input:focus + label, .field input:not(:placeholder-shown) + label,
-    .field textarea:focus + label, .field textarea:not(:placeholder-shown) + label,
-    .field select:focus + label, .field select:valid + label { top: 0; font-size: .7rem; letter-spacing: .15em; text-transform: uppercase; color: var(--copper-light); }
-    .field .error-msg { display: none; color: #F0A58A; font-size: .75rem; margin-top: .35rem; }
-    .field.invalid input, .field.invalid textarea, .field.invalid select { border-color: #F0A58A; }
-    .field.invalid .error-msg { display: block; }
-
-    /* Licznik */
-    .stat-number { font-variant-numeric: tabular-nums; }
-
-    /* Menu mobilne */
-    #mobileMenu { transition: opacity .4s ease, visibility .4s ease; }
-    #mobileMenu.open { opacity: 1; visibility: visible; }
-    #mobileMenu a { transition: color .3s ease; }
-    .burger span { transition: transform .35s ease, opacity .35s ease; }
-    .burger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
-    .burger.open span:nth-child(2) { opacity: 0; }
-    .burger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
-
-    /* Przycisk „do góry” */
-    #toTop { transition: opacity .4s ease, transform .4s ease; }
-    #toTop.show { opacity: 1; transform: none; pointer-events: auto; }
-
-    /* Toast */
-    #toast { transition: opacity .4s ease, transform .4s ease; }
-    #toast.show { opacity: 1; transform: translate(-50%, 0); }
-  </style>
-
-  <!-- Dane firmy dla Google (SEO lokalne) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -220,643 +37,880 @@
     "openingHoursSpecification": [{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "17:00" }]
   }
   </script>
+
+  <style>
+    /* =========================================================
+       PALETA I TYPOGRAFIA
+       ========================================================= */
+    :root {
+      --bg: #F4F1EC;        /* len – tło strony */
+      --paper: #FBFAF7;     /* jasny papier – karty */
+      --sand: #E9E3D8;      /* piasek – sekcje akcentowe */
+      --line: #DED7CA;      /* linie podziału */
+      --ink: #171715;       /* czerń z logo – tekst, przyciski */
+      --muted: #67625A;     /* tekst pomocniczy */
+      --oak: #A9733F;       /* dąb / orzech z logo – akcent */
+      --oak-dark: #8A5A2E;  /* ciemny dąb – tekst akcentowy */
+      --sage: #26332C;      /* głęboka zieleń – ciemne sekcje */
+      --sage-2: #33443A;
+      --sage-soft: #DCE2D8;
+      --radius: 22px;
+      --radius-lg: 34px;
+      --wrap: 1240px;
+      --display: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      --serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+      --shadow: 0 30px 60px -30px rgba(23, 23, 21, .28);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 90px; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0; font-family: var(--display); font-size: 16px; line-height: 1.65;
+      color: var(--ink); background: var(--bg); -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font: inherit; color: inherit; }
+    ::selection { background: var(--oak); color: #fff; }
+    :focus-visible { outline: 2px solid var(--oak); outline-offset: 3px; border-radius: 6px; }
+
+    .wrap { width: min(100% - 40px, var(--wrap)); margin-inline: auto; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; }
+
+    h1, h2, h3 { font-weight: 700; letter-spacing: -.035em; line-height: 1.04; margin: 0; }
+    em.s, .s { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spacing: -.01em; }
+    p { margin: 0; }
+
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-size: 12px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--oak-dark);
+    }
+    .eyebrow::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--oak); }
+    .eyebrow.light { color: #D9B48E; }
+    .eyebrow.light::before { background: #D9B48E; }
+
+    .h2 { font-size: clamp(2.2rem, 4.6vw, 3.9rem); margin-top: 18px; }
+    .lead { font-size: clamp(1.02rem, 1.4vw, 1.15rem); color: var(--muted); max-width: 60ch; }
+
+    /* Przyciski */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 12px;
+      padding: 16px 26px; border-radius: 999px; border: 1px solid transparent;
+      font-weight: 700; font-size: 15px; cursor: pointer; white-space: nowrap;
+      transition: transform .3s ease, background-color .3s ease, color .3s ease, border-color .3s ease, box-shadow .3s ease;
+    }
+    .btn svg { width: 18px; height: 18px; transition: transform .3s ease; }
+    .btn:hover svg { transform: translateX(3px); }
+    .btn-dark { background: var(--ink); color: var(--paper); }
+    .btn-dark:hover { background: var(--oak-dark); transform: translateY(-2px); box-shadow: 0 16px 30px -14px rgba(138, 90, 46, .7); }
+    .btn-ghost { border-color: rgba(23,23,21,.25); }
+    .btn-ghost:hover { border-color: var(--ink); background: var(--ink); color: var(--paper); }
+    .btn-light { background: var(--paper); color: var(--ink); }
+    .btn-light:hover { background: #D9B48E; transform: translateY(-2px); }
+    .btn-line-light { border-color: rgba(251,250,247,.35); color: var(--paper); }
+    .btn-line-light:hover { background: var(--paper); color: var(--ink); }
+
+    .ico { width: 20px; height: 20px; flex: none; }
+
+    /* =========================================================
+       PASEK GÓRNY + NAWIGACJA
+       ========================================================= */
+    .topbar { background: var(--ink); color: #CFC9BE; font-size: 13px; }
+    .topbar .wrap { display: flex; justify-content: space-between; gap: 20px; padding: 9px 0; }
+    .topbar a:hover { color: #fff; }
+    .topbar span, .topbar a { display: inline-flex; align-items: center; gap: 8px; }
+    .topbar .ico { width: 15px; height: 15px; color: #D9B48E; }
+    .topbar-left { display: flex; gap: 28px; }
+    @media (max-width: 760px) { .topbar-hide { display: none !important; } .topbar .wrap { justify-content: center; } }
+
+    .nav {
+      position: sticky; top: 0; z-index: 50; background: rgba(244, 241, 236, .82);
+      backdrop-filter: saturate(160%) blur(14px); -webkit-backdrop-filter: saturate(160%) blur(14px);
+      border-bottom: 1px solid transparent; transition: border-color .3s ease, background-color .3s ease;
+    }
+    .nav.scrolled { border-color: var(--line); background: rgba(244, 241, 236, .94); }
+    .nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 78px; }
+    .brand img { height: 40px; width: auto; }
+    .nav-links { display: flex; gap: 6px; list-style: none; margin: 0; padding: 0; }
+    .nav-links a {
+      display: block; padding: 9px 15px; border-radius: 999px; font-weight: 600; font-size: 15px; color: #3A3833;
+      transition: background-color .25s ease, color .25s ease;
+    }
+    .nav-links a:hover { background: var(--sand); color: var(--ink); }
+    .nav-links a.active { background: var(--ink); color: var(--paper); }
+    .nav-cta { display: flex; align-items: center; gap: 10px; }
+    .nav-cta .btn { padding: 12px 20px; font-size: 14px; }
+
+    .burger {
+      display: none; width: 48px; height: 48px; border-radius: 50%; border: 1px solid var(--line);
+      background: var(--paper); cursor: pointer; position: relative;
+    }
+    .burger span { position: absolute; left: 14px; right: 14px; height: 2px; background: var(--ink); border-radius: 2px; transition: transform .3s ease, opacity .3s ease; }
+    .burger span:nth-child(1) { top: 17px; } .burger span:nth-child(2) { top: 23px; } .burger span:nth-child(3) { top: 29px; }
+    .burger[aria-expanded="true"] span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+    .burger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+    .burger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+
+    .mobile-menu {
+      position: fixed; inset: 78px 0 0 0; z-index: 49; background: var(--bg); padding: 28px 20px 40px;
+      display: flex; flex-direction: column; gap: 6px; opacity: 0; visibility: hidden; transform: translateY(-10px);
+      transition: opacity .3s ease, visibility .3s ease, transform .3s ease; overflow-y: auto;
+    }
+    .mobile-menu.open { opacity: 1; visibility: visible; transform: none; }
+    .mobile-menu a.m-link { font-size: 2rem; font-weight: 700; letter-spacing: -.03em; padding: 10px 0; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; }
+    .mobile-menu a.m-link span { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 1rem; color: var(--oak-dark); }
+    .mobile-menu .btn { margin-top: 24px; }
+
+    @media (max-width: 1080px) {
+      .nav-links, .nav-cta .btn-ghost { display: none; }
+    }
+    @media (max-width: 1080px) { .burger { display: block; } }
+    @media (max-width: 520px) { .nav-cta .btn-dark { display: none; } .brand img { height: 34px; } }
+
+    /* =========================================================
+       HERO
+       ========================================================= */
+    .hero { padding: clamp(30px, 5vw, 64px) 0 clamp(60px, 7vw, 100px); }
+    .hero-grid { display: grid; grid-template-columns: 1.08fr .92fr; gap: clamp(30px, 5vw, 80px); align-items: center; }
+    .hero h1 { font-size: clamp(2.9rem, 7vw, 6.3rem); letter-spacing: -.05em; line-height: .98; margin-top: 22px; }
+    .hero h1 .s { color: var(--oak-dark); }
+    .hero .lead { margin-top: 26px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 14px 36px; margin-top: 52px; padding-top: 28px; border-top: 1px solid var(--line); }
+    .hero-meta div { display: flex; flex-direction: column; }
+    .hero-meta strong { font-size: 1.9rem; letter-spacing: -.04em; line-height: 1.1; }
+    .hero-meta span { font-size: 13px; color: var(--muted); }
+
+    .hero-visual { position: relative; }
+    .arch {
+      border-radius: 999px 999px var(--radius-lg) var(--radius-lg); overflow: hidden; aspect-ratio: 4 / 5.4;
+      background: var(--sage); box-shadow: var(--shadow); max-height: 720px; margin-left: auto; width: min(100%, 520px);
+    }
+    .arch img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; animation: heroIn 1.6s cubic-bezier(.2,.7,.2,1) both; }
+    @keyframes heroIn { from { transform: scale(1.08); opacity: .4; } to { transform: none; opacity: 1; } }
+
+    .badge {
+      position: absolute; background: var(--paper); border-radius: 20px; padding: 16px 18px; box-shadow: var(--shadow);
+      display: flex; align-items: center; gap: 14px; font-size: 13px; line-height: 1.35;
+    }
+    .badge strong { display: block; font-size: 15px; }
+    .badge-rating { left: 0; bottom: 70px; }
+    .badge-rating .score { font-size: 2rem; font-weight: 800; letter-spacing: -.04em; }
+    .stars { color: #D19A2A; letter-spacing: 2px; font-size: 14px; }
+    .badge-3d { right: -10px; top: 46px; }
+    .badge-3d .dot { width: 42px; height: 42px; border-radius: 50%; background: var(--sage-soft); display: grid; place-items: center; color: var(--sage); }
+    .spin-text { position: absolute; left: -36px; top: 40px; width: 128px; height: 128px; animation: spin 22s linear infinite; }
+    .spin-text text { font-size: 10.5px; font-weight: 700; letter-spacing: 3.2px; text-transform: uppercase; fill: var(--ink); }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    @media (max-width: 920px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .arch { margin-inline: auto; aspect-ratio: 4 / 4.6; }
+      .badge-rating { left: 4px; bottom: 30px; }
+      .badge-3d { right: 4px; top: 30px; }
+      .spin-text { display: none; }
+    }
+
+    /* =========================================================
+       PRZEWIJANY PASEK
+       ========================================================= */
+    .marquee { background: var(--ink); color: var(--paper); overflow: hidden; padding: 22px 0; }
+    .marquee-track { display: flex; width: max-content; animation: marquee 38s linear infinite; }
+    .marquee-track > span { display: inline-block; padding-right: 0; font-size: clamp(1.4rem, 2.6vw, 2.2rem); font-weight: 700; letter-spacing: -.03em; white-space: nowrap; }
+    .marquee-track .s { color: #D9B48E; }
+    .marquee-track i { width: 10px; height: 10px; border-radius: 50%; background: var(--oak); display: inline-block; vertical-align: middle; margin: 0 32px; }
+    @keyframes marquee { to { transform: translateX(-50%); } }
+
+    /* =========================================================
+       SEKCJE OGÓLNE
+       ========================================================= */
+    section { position: relative; }
+    .section { padding: clamp(80px, 10vw, 140px) 0; }
+    .section-head { display: grid; grid-template-columns: 1fr 1fr; gap: 30px 60px; align-items: end; margin-bottom: clamp(44px, 6vw, 72px); }
+    @media (max-width: 860px) { .section-head { grid-template-columns: 1fr; } }
+
+    /* O nas */
+    .about-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(40px, 6vw, 90px); align-items: start; }
+    .about-img { position: sticky; top: 110px; }
+    .about-img .frame { border-radius: var(--radius-lg); overflow: hidden; aspect-ratio: 4 / 5; background: var(--sand); }
+    .about-img .frame img { width: 100%; height: 100%; object-fit: cover; }
+    .about-img .tag {
+      position: absolute; right: -18px; bottom: 34px; background: var(--oak); color: #fff; border-radius: 999px;
+      width: 132px; height: 132px; display: grid; place-content: center; text-align: center; box-shadow: var(--shadow);
+    }
+    .about-img .tag strong { font-size: 2rem; line-height: 1; letter-spacing: -.04em; }
+    .about-img .tag span { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; margin-top: 4px; }
+    .about-text p + p { margin-top: 18px; }
+    .about-text p { color: var(--muted); font-size: 1.05rem; }
+    .about-text p b { color: var(--ink); font-weight: 700; }
+    .features { margin-top: 44px; border-top: 1px solid var(--line); }
+    .feature { display: grid; grid-template-columns: 54px 1fr auto; gap: 18px; align-items: center; padding: 22px 0; border-bottom: 1px solid var(--line); }
+    .feature .num { font-family: var(--serif); font-style: italic; font-size: 1.5rem; color: var(--oak-dark); }
+    .feature h3 { font-size: 1.2rem; letter-spacing: -.02em; }
+    .feature p { font-size: .95rem !important; margin-top: 3px; }
+    .feature .ico { color: var(--oak); width: 26px; height: 26px; }
+    @media (max-width: 920px) { .about-grid { grid-template-columns: 1fr; } .about-img { position: relative; top: 0; } .about-img .tag { right: 10px; } }
+
+    /* Oferta */
+    .offer { background: var(--paper); }
+    .offer-list { display: grid; gap: 22px; }
+    .offer-item {
+      display: grid; grid-template-columns: 1.05fr .95fr; background: var(--bg); border-radius: var(--radius-lg);
+      overflow: hidden; border: 1px solid var(--line); transition: box-shadow .4s ease, transform .4s ease;
+    }
+    .offer-item:hover { box-shadow: var(--shadow); transform: translateY(-4px); }
+    .offer-item:nth-child(even) .offer-media { order: -1; }
+    .offer-body { padding: clamp(30px, 4.5vw, 60px); display: flex; flex-direction: column; }
+    .offer-body .idx { display: flex; justify-content: space-between; align-items: center; font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--oak-dark); }
+    .offer-body .idx .big { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 3.4rem; letter-spacing: 0; color: var(--line); line-height: 1; }
+    .offer-body h3 { font-size: clamp(1.9rem, 3.4vw, 2.8rem); margin-top: 18px; }
+    .offer-body p { color: var(--muted); margin-top: 16px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 26px 0 32px; padding: 0; list-style: none; }
+    .chips li { padding: 8px 14px; border-radius: 999px; background: var(--paper); border: 1px solid var(--line); font-size: 13.5px; font-weight: 600; }
+    .offer-body .btn { margin-top: auto; align-self: flex-start; }
+    .offer-media { min-height: 360px; background: var(--sand); overflow: hidden; }
+    .offer-media img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s ease; }
+    .offer-item:hover .offer-media img { transform: scale(1.05); }
+    .offer-item.dark { background: var(--sage); color: var(--paper); border-color: var(--sage); }
+    .offer-item.dark p { color: #BFC8BF; }
+    .offer-item.dark .idx { color: #D9B48E; }
+    .offer-item.dark .idx .big { color: var(--sage-2); }
+    .offer-item.dark .chips li { background: transparent; border-color: rgba(251,250,247,.22); }
+    @media (max-width: 860px) {
+      .offer-item { grid-template-columns: 1fr; }
+      .offer-item .offer-media { order: -1 !important; min-height: 260px; aspect-ratio: 16 / 10; }
+    }
+
+    /* Proces */
+    .process { background: var(--sage); color: var(--paper); overflow: hidden; }
+    .process .lead { color: #BFC8BF; }
+    .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; counter-reset: step; }
+    .step { background: var(--sage-2); border-radius: var(--radius); padding: 30px 26px 34px; position: relative; transition: background-color .35s ease, transform .35s ease; }
+    .step:hover { background: #3B4E43; transform: translateY(-6px); }
+    .step .n { font-family: var(--serif); font-style: italic; font-size: 3.6rem; line-height: 1; color: #D9B48E; }
+    .step h3 { font-size: 1.3rem; margin-top: 26px; letter-spacing: -.02em; }
+    .step p { color: #BFC8BF; font-size: .95rem; margin-top: 10px; }
+    .step .ico { position: absolute; top: 30px; right: 26px; width: 26px; height: 26px; color: #8FA393; }
+    @media (max-width: 1000px) { .steps { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 560px) { .steps { grid-template-columns: 1fr; } }
+
+    /* Realizacje */
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
+    .filter-btn { padding: 10px 18px; border-radius: 999px; border: 1px solid var(--line); background: var(--paper); font-weight: 600; font-size: 14px; cursor: pointer; transition: all .25s ease; }
+    .filter-btn:hover { border-color: var(--ink); }
+    .filter-btn.active { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+    @media (max-width: 860px) { .filters { justify-content: flex-start; } }
+
+    .gallery { display: grid; grid-template-columns: repeat(12, 1fr); grid-auto-rows: 120px; gap: 16px; }
+    .g-item { position: relative; border-radius: var(--radius); overflow: hidden; background: var(--sand); cursor: zoom-in; border: 0; padding: 0; text-align: left; }
+    .g-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 1s ease; }
+    .g-item:hover img { transform: scale(1.06); }
+    .g-item .cap {
+      position: absolute; left: 12px; right: 12px; bottom: 12px; background: rgba(251,250,247,.94); border-radius: 14px; padding: 12px 16px;
+      display: flex; justify-content: space-between; align-items: center; gap: 12px; transform: translateY(8px); opacity: 0; transition: all .35s ease;
+      backdrop-filter: blur(6px);
+    }
+    .g-item:hover .cap, .g-item:focus-visible .cap { transform: none; opacity: 1; }
+    .cap small { display: block; font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--oak-dark); }
+    .cap strong { font-size: 15px; line-height: 1.3; }
+    .cap .plus { width: 34px; height: 34px; border-radius: 50%; background: var(--ink); color: #fff; display: grid; place-items: center; flex: none; }
+    .g-item.hide { display: none; }
+    .g1 { grid-column: span 7; grid-row: span 4; } .g2 { grid-column: span 5; grid-row: span 2; } .g3 { grid-column: span 5; grid-row: span 2; }
+    .g4 { grid-column: span 4; grid-row: span 3; } .g5 { grid-column: span 4; grid-row: span 3; } .g6 { grid-column: span 4; grid-row: span 3; }
+    .g7 { grid-column: span 5; grid-row: span 3; } .g8 { grid-column: span 7; grid-row: span 3; }
+    .gallery.filtered .g-item { grid-column: span 4; grid-row: span 3; }
+    @media (hover: none) { .g-item .cap { opacity: 1; transform: none; } }
+    @media (max-width: 860px) {
+      .gallery { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 170px; gap: 12px; }
+      .gallery .g-item, .gallery.filtered .g-item { grid-column: span 1; grid-row: span 1; }
+      .gallery .g1, .gallery .g8 { grid-column: span 2; grid-row: span 2; }
+      .gallery.filtered .g-item { grid-column: span 2; grid-row: span 2; }
+      .g-item .cap { padding: 9px 12px; } .cap strong { font-size: 13px; } .cap .plus { display: none; }
+    }
+    .center { text-align: center; margin-top: 44px; }
+
+    .lightbox { position: fixed; inset: 0; z-index: 100; background: rgba(23,23,21,.92); display: grid; place-items: center; padding: 24px; opacity: 0; visibility: hidden; transition: opacity .3s ease, visibility .3s ease; }
+    .lightbox.open { opacity: 1; visibility: visible; }
+    .lightbox figure { margin: 0; max-width: 1100px; width: 100%; }
+    .lightbox img { width: 100%; max-height: 78vh; object-fit: contain; border-radius: 16px; }
+    .lightbox figcaption { color: var(--paper); margin-top: 14px; text-align: center; font-weight: 600; }
+    .lb-btn { position: absolute; width: 52px; height: 52px; border-radius: 50%; border: 1px solid rgba(255,255,255,.25); background: rgba(255,255,255,.08); color: #fff; cursor: pointer; display: grid; place-items: center; transition: background-color .25s ease; }
+    .lb-btn:hover { background: var(--oak); }
+    .lb-close { top: 20px; right: 20px; } .lb-prev { left: 20px; top: 50%; translate: 0 -50%; } .lb-next { right: 20px; top: 50%; translate: 0 -50%; }
+    @media (max-width: 640px) { .lb-prev, .lb-next { top: auto; bottom: 20px; translate: none; } }
+
+    /* B2B */
+    .b2b { padding: 0 0 clamp(80px, 10vw, 140px); }
+    .b2b-card {
+      background: var(--ink); color: var(--paper); border-radius: var(--radius-lg); overflow: hidden;
+      display: grid; grid-template-columns: 1.2fr .8fr; position: relative;
+    }
+    .b2b-body { padding: clamp(36px, 5.5vw, 76px); }
+    .b2b-body h2 { font-size: clamp(2rem, 4vw, 3.3rem); margin-top: 18px; }
+    .b2b-body h2 .s { color: #D9B48E; }
+    .b2b-body p { color: #B9B3A8; margin-top: 20px; max-width: 56ch; }
+    .b2b-list { list-style: none; padding: 0; margin: 30px 0 36px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px 24px; }
+    .b2b-list li { display: flex; gap: 10px; align-items: center; font-weight: 600; font-size: 15px; }
+    .b2b-list .ico { color: #D9B48E; width: 18px; height: 18px; }
+    .b2b-media { position: relative; min-height: 320px; }
+    .b2b-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    @media (max-width: 860px) { .b2b-card { grid-template-columns: 1fr; } .b2b-media { min-height: 240px; order: -1; } .b2b-list { grid-template-columns: 1fr; } }
+
+    /* Opinie */
+    .reviews { background: var(--sand); }
+    .reviews-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 22px; }
+    .score-card { background: var(--paper); border-radius: var(--radius-lg); padding: clamp(32px, 4vw, 52px); display: flex; flex-direction: column; }
+    .score-card .big { font-size: clamp(5rem, 10vw, 8rem); font-weight: 800; letter-spacing: -.06em; line-height: .9; }
+    .score-card .stars { font-size: 22px; margin-top: 12px; }
+    .score-card p { color: var(--muted); margin-top: 14px; }
+    .score-card .btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 34px; }
+    .score-card .btn { padding: 13px 20px; font-size: 14px; }
+    .qualities { display: grid; gap: 14px; }
+    .quality { background: var(--bg); border-radius: var(--radius); padding: 26px 30px; display: grid; grid-template-columns: 56px 1fr; gap: 20px; align-items: start; border: 1px solid var(--line); }
+    .quality .q-ico { width: 56px; height: 56px; border-radius: 50%; background: var(--paper); display: grid; place-items: center; color: var(--oak-dark); border: 1px solid var(--line); }
+    .quality h3 { font-size: 1.3rem; letter-spacing: -.02em; }
+    .quality p { color: var(--muted); margin-top: 6px; font-size: .97rem; }
+    .review-cta { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 18px; background: var(--paper); border-radius: var(--radius); padding: 24px 30px; }
+    .review-cta p { font-weight: 600; }
+    @media (max-width: 900px) { .reviews-grid { grid-template-columns: 1fr; } }
+
+    /* FAQ */
+    .faq-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(30px, 6vw, 90px); }
+    .faq-list { border-top: 1px solid var(--line); }
+    details { border-bottom: 1px solid var(--line); }
+    summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 24px 0; font-weight: 700; font-size: 1.15rem; letter-spacing: -.02em; }
+    summary::-webkit-details-marker { display: none; }
+    summary .pm { width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--line); display: grid; place-items: center; flex: none; transition: transform .3s ease, background-color .3s ease, color .3s ease; }
+    details[open] summary .pm { transform: rotate(45deg); background: var(--ink); color: var(--paper); border-color: var(--ink); }
+    details p { color: var(--muted); padding: 0 56px 26px 0; }
+    @media (max-width: 860px) { .faq-grid { grid-template-columns: 1fr; } }
+
+    /* Kontakt */
+    .contact { padding-bottom: clamp(80px, 10vw, 120px); }
+    .contact-card { background: var(--paper); border-radius: var(--radius-lg); border: 1px solid var(--line); display: grid; grid-template-columns: .9fr 1.1fr; overflow: hidden; }
+    .contact-info { background: var(--sage); color: var(--paper); padding: clamp(34px, 5vw, 64px); display: flex; flex-direction: column; }
+    .contact-info h2 { font-size: clamp(2.1rem, 4vw, 3.4rem); margin-top: 18px; }
+    .contact-info h2 .s { color: #D9B48E; }
+    .contact-info > p { color: #BFC8BF; margin-top: 18px; }
+    .c-list { list-style: none; padding: 0; margin: 34px 0 0; display: grid; gap: 4px; }
+    .c-list li a, .c-list li > div { display: grid; grid-template-columns: 46px 1fr; gap: 16px; align-items: center; padding: 12px 0; border-bottom: 1px solid rgba(251,250,247,.12); }
+    .c-list .c-ico { width: 46px; height: 46px; border-radius: 50%; background: var(--sage-2); display: grid; place-items: center; color: #D9B48E; transition: background-color .25s ease, color .25s ease; }
+    .c-list a:hover .c-ico { background: #D9B48E; color: var(--ink); }
+    .c-list small { display: block; font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #8FA393; }
+    .c-list strong { font-weight: 600; font-size: 1rem; }
+    .socials { display: flex; gap: 10px; margin-top: 30px; flex-wrap: wrap; }
+    .social { width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(251,250,247,.22); display: grid; place-items: center; transition: background-color .25s ease, color .25s ease; }
+    .social:hover { background: var(--paper); color: var(--ink); }
+    .social.wide { width: auto; padding: 0 18px; gap: 10px; display: inline-flex; align-items: center; font-weight: 600; font-size: 14px; border-radius: 999px; }
+
+    .form { padding: clamp(34px, 5vw, 64px); }
+    .form h3 { font-size: clamp(1.7rem, 2.8vw, 2.3rem); }
+    .form .hint { color: var(--muted); font-size: 14px; margin-top: 8px; }
+    .seg { display: inline-flex; background: var(--bg); border: 1px solid var(--line); border-radius: 999px; padding: 4px; margin-top: 26px; }
+    .seg label { position: relative; }
+    .seg input { position: absolute; opacity: 0; pointer-events: none; }
+    .seg span { display: block; padding: 10px 18px; border-radius: 999px; font-weight: 600; font-size: 14px; cursor: pointer; transition: all .25s ease; }
+    .seg input:checked + span { background: var(--ink); color: var(--paper); }
+    .seg input:focus-visible + span { outline: 2px solid var(--oak); outline-offset: 2px; }
+    .fields { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 22px; }
+    .field { display: flex; flex-direction: column; gap: 7px; }
+    .field.full { grid-column: 1 / -1; }
+    .field label { font-size: 13px; font-weight: 700; }
+    .field input, .field select, .field textarea {
+      width: 100%; background: var(--bg); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; outline: none;
+      transition: border-color .2s ease, background-color .2s ease, box-shadow .2s ease;
+    }
+    .field textarea { resize: vertical; min-height: 130px; }
+    .field select { appearance: none; -webkit-appearance: none; cursor: pointer; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23171715' stroke-width='1.6'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 16px center; padding-right: 40px; }
+    .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--oak); background: #fff; box-shadow: 0 0 0 4px rgba(169,115,63,.14); }
+    .field .err { display: none; color: #B3452C; font-size: 12.5px; font-weight: 600; }
+    .field.invalid input, .field.invalid select, .field.invalid textarea { border-color: #B3452C; }
+    .field.invalid .err { display: block; }
+    .consent { display: flex; gap: 12px; align-items: flex-start; margin-top: 18px; font-size: 13px; color: var(--muted); }
+    .consent input { width: 18px; height: 18px; margin-top: 2px; accent-color: var(--ink); flex: none; }
+    .consent.invalid { color: #B3452C; }
+    .form .btn { width: 100%; margin-top: 24px; padding: 18px 26px; }
+    .form .btn[disabled] { opacity: .6; cursor: wait; }
+    .hp { display: none !important; }
+    .form-status { display: none; margin-top: 16px; padding: 14px 18px; border-radius: 14px; font-weight: 600; font-size: 14px; }
+    .form-status.ok { display: block; background: var(--sage-soft); color: var(--sage); }
+    .form-status.bad { display: block; background: #F6E1DA; color: #8E3520; }
+    @media (max-width: 960px) { .contact-card { grid-template-columns: 1fr; } }
+    @media (max-width: 560px) { .fields { grid-template-columns: 1fr; } .seg { display: flex; } .seg label { flex: 1; text-align: center; } }
+
+    .map { margin-top: 22px; border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--line); height: 340px; background: var(--sand); }
+    .map iframe { width: 100%; height: 100%; border: 0; filter: grayscale(.35) contrast(1.03); }
+
+    /* Stopka */
+    footer { background: var(--ink); color: #B9B3A8; padding: 80px 0 30px; }
+    .foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 40px; }
+    .foot-grid img { height: 110px; width: auto; }
+    .foot-grid p { margin-top: 18px; max-width: 34ch; font-size: 15px; }
+    .foot-grid h4 { color: var(--paper); font-size: 13px; letter-spacing: .16em; text-transform: uppercase; margin: 6px 0 18px; }
+    .foot-grid ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; font-size: 15px; }
+    .foot-grid a:hover { color: #D9B48E; }
+    .foot-big { font-size: clamp(3rem, 13vw, 11.5rem); font-weight: 800; letter-spacing: -.06em; line-height: .85; color: #26251F; margin: 70px 0 0; white-space: nowrap; overflow: hidden; text-align: center; user-select: none; }
+    .foot-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; border-top: 1px solid #2E2C27; padding-top: 24px; margin-top: 20px; font-size: 13px; }
+    @media (max-width: 900px) { .foot-grid { grid-template-columns: 1fr 1fr; } .foot-grid > div:first-child { grid-column: 1 / -1; } }
+
+    /* Przyciski pływające (mobile) */
+    .fab { position: fixed; right: 18px; bottom: 18px; z-index: 40; display: flex; flex-direction: column; gap: 10px; }
+    .fab a, .fab button { width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; box-shadow: 0 14px 30px -10px rgba(0,0,0,.4); border: 0; cursor: pointer; transition: transform .25s ease, opacity .3s ease; }
+    .fab a:hover, .fab button:hover { transform: scale(1.07); }
+    .fab .f-call { background: var(--oak); color: #fff; }
+    .fab .f-wa { background: #25D366; color: #fff; }
+    .fab .f-top { background: var(--paper); color: var(--ink); opacity: 0; pointer-events: none; }
+    .fab .f-top.show { opacity: 1; pointer-events: auto; }
+    @media (min-width: 1081px) { .fab .f-call { display: none; } }
+
+    /* Animacje wejścia */
+    .reveal { opacity: 0; transform: translateY(28px); transition: opacity .9s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1); }
+    .reveal.in { opacity: 1; transform: none; }
+    .d1 { transition-delay: .1s; } .d2 { transition-delay: .2s; } .d3 { transition-delay: .3s; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .marquee-track, .spin-text, .arch img { animation: none; }
+    }
+    .no-js .reveal { opacity: 1; transform: none; }
+  </style>
 </head>
+<body class="no-js">
 
-<body class="overflow-x-hidden">
+  <!-- Ikony SVG (sprite) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+      <symbol id="i-map" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6v16l7-4 8 4 7-4V2l-7 4-8-4-7 4z"/><path d="M8 2v16M16 6v16"/></symbol>
+      <symbol id="i-cube" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.7l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.7l7 4a2 2 0 0 0 2 0l7-4a2 2 0 0 0 1-1.7z"/><path d="M3.3 7 12 12l8.7-5M12 22V12"/></symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 10 5-10 5L2 7l10-5z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></symbol>
+      <symbol id="i-handshake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.9-3.9a3 3 0 0 0-4.2 0l-.9.9a1 1 0 1 1-3-3l2.8-2.8a5.8 5.8 0 0 1 7.1-.9l.5.3a4 4 0 0 0 2.8.5L21 4"/><path d="m21 3 1 11h-2M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3M3 4h8"/></symbol>
+      <symbol id="i-ruler" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.4 2.4 0 0 1 0-3.4l2.6-2.6a2.4 2.4 0 0 1 3.4 0z"/><path d="m14.5 12.5 2-2M11.5 9.5l2-2M8.5 6.5l2-2M17.5 15.5l2-2"/></symbol>
+      <symbol id="i-pen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></symbol>
+      <symbol id="i-saw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></symbol>
+      <symbol id="i-key" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6M15.5 7.5l3 3L22 7l-3-3"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+      <symbol id="i-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></symbol>
+      <symbol id="i-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></symbol>
+      <symbol id="i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></symbol>
+      <symbol id="i-gem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l4 6-10 13L2 9z"/><path d="M11 3 8 9l4 13 4-13-3-6M2 9h20"/></symbol>
+      <symbol id="i-wallet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12V8H6a2 2 0 0 1 0-4h12v4"/><path d="M4 6v12a2 2 0 0 0 2 2h14v-4"/><path d="M18 12a2 2 0 0 0 0 4h4v-4z"/></symbol>
+      <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"/></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
+      <symbol id="i-google" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.3c0-.8-.1-1.5-.2-2.3H12v4.3h5.9a5 5 0 0 1-2.2 3.3v2.8h3.6c2.1-1.9 3.3-4.8 3.3-8.1z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.8c-1 .7-2.2 1.1-3.7 1.1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.9A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7H2.1a11 11 0 0 0 0 9.9z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.6l3.2-3.2A11 11 0 0 0 2.1 7l3.7 2.9C6.7 7.3 9.1 5.4 12 5.4z"/></symbol>
+      <symbol id="i-fb" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6c0-.9.6-1 1-1h3V1h-4c-4 0-5 3-5 5v2H6v4h3v11h5V12h3.6l.4-4z"/></symbol>
+      <symbol id="i-ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="i-msg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.5 8.5 0 1 1 21 11.5z"/></symbol>
+      <symbol id="i-wa" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.4 13.4 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zM20.5 3.5A11.8 11.8 0 0 0 1.9 17.7L.2 24l6.4-1.7A11.8 11.8 0 0 0 24 12a11.7 11.7 0 0 0-3.5-8.5z"/></symbol>
+    </defs>
+  </svg>
 
-  <!-- ============================================================
-       NAWIGACJA
-  ============================================================ -->
-  <header id="navbar" class="fixed top-0 inset-x-0 z-50 py-5">
-    <nav class="max-w-7xl mx-auto px-5 lg:px-8 flex items-center justify-between" aria-label="Główna nawigacja">
-      <a href="#home" class="flex items-center gap-3 group" aria-label="Mirage Meble – strona główna">
-        <img src="img/logo-znak-jasny.png" alt="" class="h-10 w-auto shrink-0" width="368" height="312" />
-        <img src="img/logo-napis-jasny.png" alt="Mirage Meble" class="h-8 sm:h-9 w-auto" width="918" height="210" />
-      </a>
-
-      <ul class="hidden lg:flex items-center gap-9 text-[13px] font-medium tracking-[0.12em] uppercase text-cream-100/85">
-        <li><a href="#home" class="nav-link hover:text-copper-300">Start</a></li>
-        <li><a href="#o-nas" class="nav-link hover:text-copper-300">O nas</a></li>
-        <li><a href="#oferta" class="nav-link hover:text-copper-300">Oferta</a></li>
-        <li><a href="#realizacje" class="nav-link hover:text-copper-300">Realizacje</a></li>
-        <li><a href="#opinie" class="nav-link hover:text-copper-300">Opinie</a></li>
-        <li><a href="#kontakt" class="nav-link hover:text-copper-300">Kontakt</a></li>
-      </ul>
-
-      <div class="flex items-center gap-4">
-        <a href="tel:+48883000798" class="hidden md:inline-flex items-center gap-2 text-cream-100/90 hover:text-copper-300 text-sm transition">
-          <i class="fa-solid fa-phone text-copper-400"></i> +48 883 000 798
-        </a>
-        <a href="#kontakt" class="hidden sm:inline-flex btn-copper text-white text-[12px] font-semibold tracking-[0.15em] uppercase px-5 py-3 rounded-sm">Bezpłatna wycena</a>
-        <button id="burger" class="burger lg:hidden flex flex-col justify-center gap-[5px] w-10 h-10 items-center" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobileMenu">
-          <span class="block w-6 h-[2px] bg-cream-100"></span>
-          <span class="block w-6 h-[2px] bg-cream-100"></span>
-          <span class="block w-6 h-[2px] bg-cream-100"></span>
-        </button>
+  <!-- ========================= PASEK GÓRNY ========================= -->
+  <div class="topbar">
+    <div class="wrap">
+      <div class="topbar-left">
+        <span class="topbar-hide"><svg class="ico"><use href="#i-pin"/></svg>ul. Jesienna 87/89, Częstochowa</span>
+        <span class="topbar-hide"><svg class="ico"><use href="#i-clock"/></svg>Pon.–pt. 8:00–17:00</span>
       </div>
-    </nav>
+      <div class="topbar-left">
+        <a href="mailto:meble.mirage24@gmail.com" class="topbar-hide"><svg class="ico"><use href="#i-mail"/></svg>meble.mirage24@gmail.com</a>
+        <a href="tel:+48883000798"><svg class="ico"><use href="#i-phone"/></svg>+48 883 000 798</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================= NAWIGACJA ========================= -->
+  <header class="nav" id="nav">
+    <div class="wrap">
+      <a href="#start" class="brand" aria-label="Mirage Meble – strona główna">
+        <img src="img/logo-poziome-ciemne.png" alt="Mirage Meble" width="817" height="200" />
+      </a>
+      <nav aria-label="Menu główne">
+        <ul class="nav-links">
+          <li><a href="#o-nas">O nas</a></li>
+          <li><a href="#oferta">Oferta</a></li>
+          <li><a href="#proces">Jak pracujemy</a></li>
+          <li><a href="#realizacje">Realizacje</a></li>
+          <li><a href="#opinie">Opinie</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+      <div class="nav-cta">
+        <a href="tel:+48883000798" class="btn btn-ghost"><svg class="ico"><use href="#i-phone"/></svg>Zadzwoń</a>
+        <a href="#kontakt" class="btn btn-dark">Bezpłatna wycena</a>
+        <button class="burger" id="burger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
   </header>
 
-  <!-- Menu mobilne -->
-  <div id="mobileMenu" class="fixed inset-0 z-40 bg-forest-950/98 grain opacity-0 invisible flex flex-col items-center justify-center lg:hidden">
-    <ul class="text-center space-y-7 font-serif text-4xl text-cream-100">
-      <li><a href="#home" class="mobile-link hover:text-copper-400">Start</a></li>
-      <li><a href="#o-nas" class="mobile-link hover:text-copper-400">O nas</a></li>
-      <li><a href="#oferta" class="mobile-link hover:text-copper-400">Oferta</a></li>
-      <li><a href="#realizacje" class="mobile-link hover:text-copper-400">Realizacje</a></li>
-      <li><a href="#opinie" class="mobile-link hover:text-copper-400">Opinie</a></li>
-      <li><a href="#kontakt" class="mobile-link hover:text-copper-400">Kontakt</a></li>
-    </ul>
-    <a href="tel:+48883000798" class="mt-12 text-copper-300 tracking-[0.15em] text-sm"><i class="fa-solid fa-phone mr-2"></i>+48 883 000 798</a>
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a class="m-link" href="#o-nas">O nas <span>01</span></a>
+    <a class="m-link" href="#oferta">Oferta <span>02</span></a>
+    <a class="m-link" href="#proces">Jak pracujemy <span>03</span></a>
+    <a class="m-link" href="#realizacje">Realizacje <span>04</span></a>
+    <a class="m-link" href="#opinie">Opinie <span>05</span></a>
+    <a class="m-link" href="#kontakt">Kontakt <span>06</span></a>
+    <a href="#kontakt" class="btn btn-dark">Bezpłatna wycena<svg><use href="#i-arrow"/></svg></a>
+    <a href="tel:+48883000798" class="btn btn-ghost"><svg class="ico"><use href="#i-phone"/></svg>+48 883 000 798</a>
   </div>
 
   <main>
-    <!-- ============================================================
-         1. HERO
-    ============================================================ -->
-    <section id="home" class="relative min-h-[100svh] flex items-center overflow-hidden bg-forest-900">
-      <!-- Kadr kuchni z materiałów Mirage Meble -->
-      <div class="absolute inset-y-0 right-0 w-full lg:w-[46%] overflow-hidden">
-        <img src="img/kuchnia-mirage.jpg" alt="Kuchnia na wymiar w butelkowej zieleni i drewnie orzechowym" class="hero-img w-full h-full object-cover" fetchpriority="high" />
-        <div class="absolute inset-0 hero-fade"></div>
-      </div>
-      <!-- Pionowy panel drewna i miedziana linia – jak na plakacie -->
-      <div class="wood-panel hidden md:block absolute inset-y-0 left-0 w-10 lg:w-16" aria-hidden="true"></div>
-      <div class="hidden md:block absolute inset-y-0 left-14 lg:left-24 w-px bg-copper-500/50" aria-hidden="true"></div>
-      <div class="absolute inset-0 grain opacity-40 pointer-events-none"></div>
-
-      <div class="relative z-10 max-w-7xl mx-auto px-5 md:pl-24 lg:pl-36 lg:pr-8 pt-32 pb-24 w-full">
-        <div class="max-w-2xl">
-          <p class="ornament ornament-left text-copper-400 text-xs font-semibold tracking-widest2 uppercase mb-7 reveal">Mirage Meble · pracownia mebli</p>
-          <h1 class="font-serif text-cream-100 text-6xl sm:text-7xl lg:text-[6.2rem] leading-[0.95] font-medium uppercase reveal reveal-delay-1">
-            Meble<br />na wymiar
-          </h1>
-          <p class="mt-6 text-cream-100/90 text-xl sm:text-2xl font-light tracking-[0.12em] reveal reveal-delay-1">Od pomiaru po montaż</p>
-          <span class="block w-40 h-px bg-copper-500 mt-9 reveal reveal-delay-2"></span>
-          <ul class="mt-8 flex flex-wrap items-center gap-x-4 gap-y-2 text-cream-100/85 text-sm sm:text-[15px] tracking-[0.08em] reveal reveal-delay-2">
-            <li>Kuchnie</li><li class="text-copper-500" aria-hidden="true">•</li>
-            <li>Szafy i garderoby</li><li class="text-copper-500" aria-hidden="true">•</li>
-            <li>Zabudowy</li><li class="text-copper-500" aria-hidden="true">•</li>
-            <li>Meble do salonu i biura</li>
-          </ul>
-          <p class="mt-10 font-serif text-cream-100 text-3xl sm:text-4xl leading-tight reveal reveal-delay-3">Stwórzmy razem<br />Twoją przestrzeń</p>
-          <div class="mt-9 flex flex-col sm:flex-row gap-4 reveal reveal-delay-3">
-            <a href="#kontakt" class="btn-frame group inline-flex items-center gap-5 border border-copper-500 text-cream-100 px-7 py-4 rounded-sm">
-              <i class="fa-solid fa-arrow-right-long text-copper-400 transition-transform group-hover:translate-x-1"></i>
-              <span class="text-[13px] font-medium tracking-[0.14em] leading-snug">Bezpłatna wycena<br class="hidden sm:block" /> i konsultacja</span>
-            </a>
-            <a href="#realizacje" class="btn-outline inline-flex items-center justify-center border border-cream-100/30 text-cream-100 text-[13px] font-medium tracking-[0.14em] uppercase px-7 py-4 rounded-sm">
-              Zobacz realizacje
-            </a>
-          </div>
-
-          <div class="mt-14 grid grid-cols-3 gap-6 max-w-lg border-t border-cream-100/15 pt-8 reveal reveal-delay-3">
-            <div>
-              <p class="font-serif text-4xl text-copper-400"><span class="stat-number">2022</span></p>
-              <p class="text-[11px] tracking-[0.15em] uppercase text-cream-100/60 mt-1">na rynku od</p>
-            </div>
-            <div>
-              <p class="font-serif text-4xl text-copper-400"><span class="stat-number" data-count="5">0</span></p>
-              <p class="text-[11px] tracking-[0.15em] uppercase text-cream-100/60 mt-1">dużych miast w zasięgu</p>
-            </div>
-            <div>
-              <p class="font-serif text-4xl text-copper-400"><span class="stat-number" data-count="100">0</span>%</p>
-              <p class="text-[11px] tracking-[0.15em] uppercase text-cream-100/60 mt-1">mebli na wymiar</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <a href="#o-nas" class="hidden sm:flex absolute bottom-8 left-1/2 -translate-x-1/2 z-10 text-cream-100/60 hover:text-copper-400 transition flex-col items-center gap-2 text-[10px] tracking-widest2 uppercase" aria-label="Przewiń do sekcji O nas">
-        Przewiń <i class="fa-solid fa-chevron-down animate-bounce"></i>
-      </a>
-    </section>
-
-    <!-- ============================================================
-         2. O NAS
-    ============================================================ -->
-    <section id="o-nas" class="py-24 lg:py-32 bg-cream-100 relative overflow-hidden">
-      <div class="max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-2 gap-16 lg:gap-20 items-center">
-        <!-- Zdjęcia -->
-        <div class="relative reveal">
-          <div class="relative aspect-[4/5] overflow-hidden rounded-sm shadow-2xl">
-            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1100&q=80" alt="Wnętrze z zabudową meblową na wymiar" class="w-full h-full object-cover" loading="lazy" />
-          </div>
-          <div class="hidden sm:block absolute -bottom-10 -right-6 lg:-right-10 w-1/2 aspect-square overflow-hidden rounded-sm border-[10px] border-cream-100 shadow-2xl">
-            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=700&q=80" alt="Detal wykończenia mebli" class="w-full h-full object-cover" loading="lazy" />
-          </div>
-          <div class="absolute -top-6 -left-6 w-32 h-32 border border-copper-500/60 rounded-sm -z-0 pointer-events-none"></div>
-          <div class="absolute top-8 left-0 -translate-x-1/4 bg-forest-800 text-cream-100 px-6 py-5 shadow-xl rounded-sm">
-            <p class="font-serif text-4xl text-copper-400 leading-none">100%</p>
-            <p class="text-[10px] tracking-[0.2em] uppercase mt-2">na wymiar</p>
-          </div>
-        </div>
-
-        <!-- Tekst -->
+    <!-- ========================= HERO ========================= -->
+    <section class="hero" id="start">
+      <div class="wrap hero-grid">
         <div>
-          <p class="ornament ornament-left text-copper-600 text-xs font-semibold tracking-widest2 uppercase mb-5 reveal">O nas</p>
-          <h2 class="font-serif text-4xl sm:text-5xl lg:text-[3.4rem] leading-[1.08] text-forest-800 font-medium reveal reveal-delay-1">
-            Kompleksowo. Precyzyjnie. <em class="text-copper-600">Bez kompromisów.</em>
-          </h2>
-          <div class="mt-8 space-y-5 text-ink/75 leading-relaxed reveal reveal-delay-2">
-            <p>
-              Mirage Meble to pracownia, w której rzemiosło spotyka się z nowoczesnym projektowaniem. Tworzymy meble na wymiar, które idealnie wpisują się w architekturę wnętrza, styl życia domowników i realny sposób korzystania z przestrzeni.
-            </p>
-            <p>
-              Nie sprzedajemy gotowych rozwiązań – <strong class="text-forest-800 font-semibold">każdy projekt powstaje od zera</strong>. Doradzamy w doborze materiałów, okuć i oświetlenia, przygotowujemy wizualizacje 3D, a następnie produkujemy i montujemy meble z dbałością o każdy detal.
-            </p>
-            <p>
-              Na co dzień współpracujemy z <strong class="text-forest-800 font-semibold">firmami wykończeniowymi, architektami i projektantami wnętrz</strong>. Rozumiemy harmonogramy budowy, dotrzymujemy terminów i koordynujemy prace z pozostałymi ekipami tak, aby inwestycja pod klucz przebiegła sprawnie – bez opóźnień i niespodzianek.
-            </p>
+          <span class="eyebrow reveal">Pracownia mebli na wymiar</span>
+          <h1 class="reveal d1">Meble, które <span class="s">pasują</span> co&nbsp;do milimetra.</h1>
+          <p class="lead reveal d2">Projektujemy, produkujemy i montujemy kuchnie, szafy, garderoby oraz zabudowy wnętrz. Jeden zespół – od pierwszego pomiaru po ostatnią regulację frontów.</p>
+          <div class="hero-actions reveal d3">
+            <a href="#kontakt" class="btn btn-dark">Umów bezpłatną wycenę<svg><use href="#i-arrow"/></svg></a>
+            <a href="#realizacje" class="btn btn-ghost">Zobacz realizacje</a>
           </div>
+          <div class="hero-meta reveal d3">
+            <div><strong>od 2022</strong><span>tworzymy wnętrza</span></div>
+            <div><strong>5,0 ★</strong><span>24 opinie w Oferteo</span></div>
+            <div><strong>5 miast</strong><span>i okolice w zasięgu</span></div>
+          </div>
+        </div>
 
-          <div class="mt-10 grid sm:grid-cols-2 gap-6 reveal reveal-delay-3">
-            <div class="flex gap-4">
-              <span class="w-12 h-12 shrink-0 rounded-full bg-forest-800 text-copper-400 flex items-center justify-center"><i class="fa-solid fa-pen-ruler"></i></span>
-              <div>
-                <h3 class="font-semibold text-forest-800">Projekt i wizualizacja 3D</h3>
-                <p class="text-sm text-ink/65 mt-1">Zobaczysz swoje meble, zanim powstaną.</p>
-              </div>
-            </div>
-            <div class="flex gap-4">
-              <span class="w-12 h-12 shrink-0 rounded-full bg-forest-800 text-copper-400 flex items-center justify-center"><i class="fa-solid fa-gem"></i></span>
-              <div>
-                <h3 class="font-semibold text-forest-800">Materiały premium</h3>
-                <p class="text-sm text-ink/65 mt-1">Sprawdzone płyty, fronty i okucia renomowanych marek.</p>
-              </div>
-            </div>
-            <div class="flex gap-4">
-              <span class="w-12 h-12 shrink-0 rounded-full bg-forest-800 text-copper-400 flex items-center justify-center"><i class="fa-solid fa-handshake"></i></span>
-              <div>
-                <h3 class="font-semibold text-forest-800">Partner dla B2B</h3>
-                <p class="text-sm text-ink/65 mt-1">Stałe warunki i priorytetowe terminy dla firm.</p>
-              </div>
-            </div>
-            <div class="flex gap-4">
-              <span class="w-12 h-12 shrink-0 rounded-full bg-forest-800 text-copper-400 flex items-center justify-center"><i class="fa-solid fa-map-location-dot"></i></span>
-              <div>
-                <h3 class="font-semibold text-forest-800">Działamy w całej Polsce centralnej</h3>
-                <p class="text-sm text-ink/65 mt-1">Częstochowa, Śląsk, Łódź, Warszawa i Wrocław.</p>
-              </div>
-            </div>
+        <div class="hero-visual reveal d2">
+          <div class="arch">
+            <img src="img/kuchnia-mirage.jpg" alt="Kuchnia na wymiar w butelkowej zieleni z wyspą z drewna orzechowego" width="484" height="954" fetchpriority="high" />
+          </div>
+          <svg class="spin-text" viewBox="0 0 128 128" aria-hidden="true">
+            <defs><path id="circle" d="M64 64m-50 0a50 50 0 1 1 100 0a50 50 0 1 1-100 0"/></defs>
+            <circle cx="64" cy="64" r="63" fill="#FBFAF7"/>
+            <text><textPath href="#circle">Mirage Meble · na wymiar · pod klucz ·</textPath></text>
+            <circle cx="64" cy="64" r="6" fill="#A9733F"/>
+          </svg>
+          <div class="badge badge-3d">
+            <span class="dot"><svg class="ico"><use href="#i-cube"/></svg></span>
+            <div><strong>Projekt 3D</strong>zobacz meble, zanim powstaną</div>
+          </div>
+          <div class="badge badge-rating">
+            <span class="score">5,0</span>
+            <div><span class="stars">★★★★★</span><br /><strong>24 opinie</strong>w serwisie Oferteo</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Proces współpracy -->
-    <section class="bg-forest-800 grain py-20 lg:py-24 text-cream-100" aria-labelledby="proces-title">
-      <div class="max-w-7xl mx-auto px-5 lg:px-8">
-        <div class="text-center max-w-2xl mx-auto mb-14">
-          <p class="ornament text-copper-400 text-xs font-semibold tracking-widest2 uppercase mb-4 reveal">Jak pracujemy</p>
-          <h2 id="proces-title" class="font-serif text-4xl sm:text-5xl font-medium reveal reveal-delay-1">Od pomysłu do montażu w 4 krokach</h2>
-        </div>
-        <ol class="grid sm:grid-cols-2 lg:grid-cols-4 gap-px bg-cream-100/10">
-          <li class="bg-forest-800 p-8 reveal">
-            <span class="font-serif text-6xl text-copper-500/80">01</span>
-            <h3 class="mt-4 text-lg font-semibold tracking-wide">Konsultacja i pomiar</h3>
-            <p class="mt-3 text-sm text-cream-100/65 leading-relaxed">Poznajemy Twoje potrzeby, styl i budżet. Wykonujemy precyzyjny pomiar pomieszczenia.</p>
-          </li>
-          <li class="bg-forest-800 p-8 reveal reveal-delay-1">
-            <span class="font-serif text-6xl text-copper-500/80">02</span>
-            <h3 class="mt-4 text-lg font-semibold tracking-wide">Projekt i wycena</h3>
-            <p class="mt-3 text-sm text-cream-100/65 leading-relaxed">Przygotowujemy wizualizację 3D, dobieramy materiały i przedstawiamy przejrzystą wycenę.</p>
-          </li>
-          <li class="bg-forest-800 p-8 reveal reveal-delay-2">
-            <span class="font-serif text-6xl text-copper-500/80">03</span>
-            <h3 class="mt-4 text-lg font-semibold tracking-wide">Produkcja</h3>
-            <p class="mt-3 text-sm text-cream-100/65 leading-relaxed">Meble powstają w naszej pracowni na nowoczesnych maszynach, pod okiem doświadczonych stolarzy.</p>
-          </li>
-          <li class="bg-forest-800 p-8 reveal reveal-delay-3">
-            <span class="font-serif text-6xl text-copper-500/80">04</span>
-            <h3 class="mt-4 text-lg font-semibold tracking-wide">Montaż pod klucz</h3>
-            <p class="mt-3 text-sm text-cream-100/65 leading-relaxed">Montujemy, regulujemy i sprzątamy po sobie. Odbierasz gotowe wnętrze – bez stresu.</p>
-          </li>
-        </ol>
+    <!-- ========================= PASEK ========================= -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Kuchnie <i></i> Szafy <span class="s">i</span> garderoby <i></i> Ściany RTV <i></i> Meble łazienkowe <i></i> Biblioteczki <i></i> Biuro <i></i> Realizacje <span class="s">pod klucz</span> <i></i></span>
+        <span>Kuchnie <i></i> Szafy <span class="s">i</span> garderoby <i></i> Ściany RTV <i></i> Meble łazienkowe <i></i> Biblioteczki <i></i> Biuro <i></i> Realizacje <span class="s">pod klucz</span> <i></i></span>
       </div>
-    </section>
+    </div>
 
-    <!-- ============================================================
-         3. OFERTA
-    ============================================================ -->
-    <section id="oferta" class="py-24 lg:py-32 bg-cream-50">
-      <div class="max-w-7xl mx-auto px-5 lg:px-8">
-        <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-16">
-          <div class="max-w-2xl">
-            <p class="ornament ornament-left text-copper-600 text-xs font-semibold tracking-widest2 uppercase mb-5 reveal">Oferta</p>
-            <h2 class="font-serif text-4xl sm:text-5xl lg:text-[3.4rem] leading-[1.08] text-forest-800 font-medium reveal reveal-delay-1">
-              Rozwiązania szyte na miarę <em class="text-copper-600">Twojej przestrzeni</em>
-            </h2>
+    <!-- ========================= O NAS ========================= -->
+    <section class="section" id="o-nas">
+      <div class="wrap about-grid">
+        <div class="about-img reveal">
+          <div class="frame">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80" alt="Jasne wnętrze z zabudową meblową na wymiar" loading="lazy" />
           </div>
-          <p class="max-w-md text-ink/70 leading-relaxed reveal reveal-delay-2">
-            Niezależnie od tego, czy urządzasz jedno pomieszczenie, czy cały dom – zapewnimy spójny styl i najwyższą jakość wykonania w każdym detalu.
-          </p>
+          <div class="tag"><strong>100%</strong><span>na wymiar</span></div>
         </div>
 
-        <div class="grid md:grid-cols-2 gap-8">
-          <!-- Kuchnie -->
-          <article class="offer-card bg-white rounded-sm overflow-hidden group reveal">
-            <div class="relative aspect-[16/10] overflow-hidden">
-              <img src="https://images.unsplash.com/photo-1556912173-3bb406ef7e77?auto=format&fit=crop&w=1100&q=80" alt="Nowoczesna kuchnia na wymiar" class="w-full h-full object-cover" loading="lazy" />
-              <span class="absolute top-5 left-5 bg-forest-800/90 text-copper-300 text-[11px] font-semibold tracking-[0.2em] uppercase px-4 py-2">01 · Kuchnie</span>
+        <div class="about-text">
+          <span class="eyebrow reveal">O nas</span>
+          <h2 class="h2 reveal d1">Rzemiosło spotyka <span class="s">nowoczesne</span> projektowanie.</h2>
+          <div style="margin-top:30px">
+            <p class="reveal d1">Mirage Meble to pracownia, w której tworzymy meble idealnie wpisane w architekturę wnętrza, styl życia domowników i realny sposób korzystania z przestrzeni.</p>
+            <p class="reveal d2">Nie sprzedajemy gotowych rozwiązań – <b>każdy projekt powstaje od zera</b>. Doradzamy w doborze materiałów, okuć i oświetlenia, przygotowujemy wizualizacje 3D, a następnie produkujemy i montujemy meble z dbałością o każdy detal.</p>
+            <p class="reveal d2">Na co dzień współpracujemy z <b>firmami wykończeniowymi, architektami i projektantami wnętrz</b>. Rozumiemy harmonogramy budowy, dotrzymujemy terminów i koordynujemy prace z pozostałymi ekipami.</p>
+          </div>
+
+          <div class="features">
+            <div class="feature reveal"><span class="num">01</span><div><h3>Projekt i wizualizacja 3D</h3><p>Zobaczysz swoje meble, zanim powstaną.</p></div><svg class="ico"><use href="#i-cube"/></svg></div>
+            <div class="feature reveal"><span class="num">02</span><div><h3>Materiały premium</h3><p>Sprawdzone płyty, fronty i okucia renomowanych marek.</p></div><svg class="ico"><use href="#i-layers"/></svg></div>
+            <div class="feature reveal"><span class="num">03</span><div><h3>Partner dla B2B</h3><p>Stałe warunki i priorytetowe terminy dla firm.</p></div><svg class="ico"><use href="#i-handshake"/></svg></div>
+            <div class="feature reveal"><span class="num">04</span><div><h3>Polska centralna i południowa</h3><p>Częstochowa, Katowice i Śląsk, Łódź, Warszawa, Wrocław.</p></div><svg class="ico"><use href="#i-map"/></svg></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= OFERTA ========================= -->
+    <section class="section offer" id="oferta">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow reveal">Oferta</span>
+            <h2 class="h2 reveal d1">Szyte na miarę <span class="s">Twojej</span> przestrzeni.</h2>
+          </div>
+          <p class="lead reveal d2">Niezależnie od tego, czy urządzasz jedno pomieszczenie, czy cały dom – zapewnimy spójny styl i najwyższą jakość wykonania w każdym detalu.</p>
+        </div>
+
+        <div class="offer-list">
+          <article class="offer-item reveal">
+            <div class="offer-body">
+              <div class="idx"><span>Kuchnie</span><span class="big">01</span></div>
+              <h3>Meble kuchenne</h3>
+              <p>Kuchnia to miejsce, w którym funkcjonalność musi iść w parze z estetyką. Projektujemy ergonomiczne układy, wykorzystujemy każdy centymetr i dobieramy fronty, blaty oraz okucia, które posłużą latami.</p>
+              <ul class="chips"><li>Fronty lakierowane i fornirowane</li><li>Blaty z kamienia i spieków</li><li>Okucia Blum / Hettich</li><li>Wyspy i zabudowa AGD</li></ul>
+              <a href="#kontakt" class="btn btn-dark" data-service="Meble kuchenne">Zapytaj o kuchnię<svg><use href="#i-arrow"/></svg></a>
             </div>
-            <div class="p-8 lg:p-10">
-              <h3 class="font-serif text-3xl text-forest-800 font-semibold">Meble kuchenne</h3>
-              <p class="mt-4 text-ink/70 leading-relaxed">
-                Kuchnia to miejsce, w którym funkcjonalność musi iść w parze z estetyką. Projektujemy ergonomiczne układy, maksymalnie wykorzystujemy każdy centymetr i dobieramy fronty, blaty oraz okucia, które posłużą latami – od minimalistycznych zabudów bezuchwytowych po ponadczasową klasykę.
-              </p>
-              <ul class="mt-6 grid grid-cols-2 gap-y-2 gap-x-4 text-sm text-ink/75">
-                <li><i class="fa-solid fa-check text-copper-500 mr-2"></i>Fronty lakierowane i fornirowane</li>
-                <li><i class="fa-solid fa-check text-copper-500 mr-2"></i>Blaty z kamienia i spieków</li>
-                <li><i class="fa-solid fa-check text-copper-500 mr-2"></i>Okucia Blum / Hettich</li>
-                <li><i class="fa-solid fa-check text-copper-500 mr-2"></i>Wyspy i zabudowa AGD</li>
-              </ul>
-              <a href="#kontakt" data-service="Meble kuchenne" class="service-link inline-flex items-center gap-3 mt-8 text-forest-800 font-semibold text-sm tracking-[0.12em] uppercase group-hover:text-copper-600 transition">
-                Zapytaj o kuchnię <i class="fa-solid fa-arrow-right-long transition-transform group-hover:translate-x-2"></i>
-              </a>
-            </div>
+            <div class="offer-media"><img src="https://images.unsplash.com/photo-1556912173-3bb406ef7e77?auto=format&fit=crop&w=1100&q=80" alt="Nowoczesna kuchnia na wymiar" loading="lazy" /></div>
           </article>
 
-          <!-- Szafy -->
-          <article class="offer-card bg-white rounded-sm overflow-hidden group reveal reveal-delay-1">
-            <div class="relative aspect-[16/10] overflow-hidden">
-              <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1100&q=80" alt="Szafa i garderoba na wymiar" class="w-full h-full object-cover" loading="lazy" />
-              <span class="absolute top-5 left-5 bg-forest-800/90 text-copper-300 text-[11px] font-semibold tracking-[0.2em] uppercase px-4 py-2">02 · Szafy</span>
+          <article class="offer-item reveal">
+            <div class="offer-body">
+              <div class="idx"><span>Szafy</span><span class="big">02</span></div>
+              <h3>Szafy i garderoby</h3>
+              <p>Porządek, który zachwyca. Tworzymy szafy wnękowe, przesuwne i garderoby walk-in dopasowane do skosów, wnęk i nietypowych przestrzeni. Przemyślane wnętrza i oświetlenie LED sprawiają, że wszystko ma swoje miejsce.</p>
+              <ul class="chips"><li>Drzwi przesuwne i uchylne</li><li>Garderoby walk-in</li><li>Zabudowy pod skosy</li><li>Oświetlenie LED</li></ul>
+              <a href="#kontakt" class="btn btn-dark" data-service="Szafy i garderoby">Zapytaj o szafę<svg><use href="#i-arrow"/></svg></a>
             </div>
-            <div class="p-8 lg:p-10">
-              <h3 class="font-serif text-3xl text-forest-800 font-semibold">Szafy i garderoby</h3>
-              <p class="mt-4 text-ink/70 leading-relaxed">
-                Porządek, który zachwyca. Tworzymy szafy wnękowe, przesuwne i garderoby typu walk-in, idealnie dopasowane do skosów, wnęk i nietypowych przestrzeni. Przemyślane wnętrza z systemami organizacji i oświetleniem LED sprawiają, że wszystko ma swoje miejsce.
-              </p>
-              <ul class="mt-6 grid grid-cols-2 gap-y-2 gap-x-4 text-sm text-ink/75">
-                <li><i class="fa-solid fa-check text-copper-500 mr-2"></i>Drzwi przesuwne i uchylne</li>
-                <li><i class="fa-solid fa-check text-copper-500 mr-2"></i>Garderoby walk-in</li>
-                <li><i class="fa-solid fa-check text-copper-500 mr-2"></i>Zabudowy pod skosy</li>
-                <li><i class="fa-solid fa-check text-copper-500 mr-2"></i>Oświetlenie LED</li>
-              </ul>
-              <a href="#kontakt" data-service="Szafy i garderoby" class="service-link inline-flex items-center gap-3 mt-8 text-forest-800 font-semibold text-sm tracking-[0.12em] uppercase group-hover:text-copper-600 transition">
-                Zapytaj o szafę <i class="fa-solid fa-arrow-right-long transition-transform group-hover:translate-x-2"></i>
-              </a>
-            </div>
+            <div class="offer-media"><img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1100&q=80" alt="Szafa i garderoba na wymiar" loading="lazy" /></div>
           </article>
 
-          <!-- Zabudowy -->
-          <article class="offer-card bg-white rounded-sm overflow-hidden group reveal">
-            <div class="relative aspect-[16/10] overflow-hidden">
-              <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1100&q=80" alt="Zabudowa salonu na wymiar" class="w-full h-full object-cover" loading="lazy" />
-              <span class="absolute top-5 left-5 bg-forest-800/90 text-copper-300 text-[11px] font-semibold tracking-[0.2em] uppercase px-4 py-2">03 · Zabudowy</span>
+          <article class="offer-item reveal">
+            <div class="offer-body">
+              <div class="idx"><span>Zabudowy</span><span class="big">03</span></div>
+              <h3>Zabudowy, salon i biuro</h3>
+              <p>Salon, łazienka, sypialnia, gabinet czy przedpokój – projektujemy zabudowy, które porządkują przestrzeń i nadają jej charakter. Ściany RTV, biblioteczki, meble łazienkowe, panele ścienne i ukryte drzwi tworzą spójną całość.</p>
+              <ul class="chips"><li>Ściany RTV i biblioteczki</li><li>Meble łazienkowe</li><li>Panele i lamele ścienne</li><li>Meble do salonu i biura</li></ul>
+              <a href="#kontakt" class="btn btn-dark" data-service="Zabudowy wnętrz">Zapytaj o zabudowę<svg><use href="#i-arrow"/></svg></a>
             </div>
-            <div class="p-8 lg:p-10">
-              <h3 class="font-serif text-3xl text-forest-800 font-semibold">Zabudowy, salon i biuro</h3>
-              <p class="mt-4 text-ink/70 leading-relaxed">
-                Salon, łazienka, sypialnia, gabinet czy przedpokój – projektujemy zabudowy, które porządkują przestrzeń i nadają jej charakter. Ściany RTV, biblioteczki, meble łazienkowe, panele ścienne i ukryte drzwi tworzą spójną, elegancką całość.
-              </p>
-              <ul class="mt-6 grid grid-cols-2 gap-y-2 gap-x-4 text-sm text-ink/75">
-                <li><i class="fa-solid fa-check text-copper-500 mr-2"></i>Ściany RTV i biblioteczki</li>
-                <li><i class="fa-solid fa-check text-copper-500 mr-2"></i>Meble łazienkowe</li>
-                <li><i class="fa-solid fa-check text-copper-500 mr-2"></i>Panele i lamele ścienne</li>
-                <li><i class="fa-solid fa-check text-copper-500 mr-2"></i>Meble do salonu i biura</li>
-              </ul>
-              <a href="#kontakt" data-service="Zabudowy wnętrz" class="service-link inline-flex items-center gap-3 mt-8 text-forest-800 font-semibold text-sm tracking-[0.12em] uppercase group-hover:text-copper-600 transition">
-                Zapytaj o zabudowę <i class="fa-solid fa-arrow-right-long transition-transform group-hover:translate-x-2"></i>
-              </a>
-            </div>
+            <div class="offer-media"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1100&q=80" alt="Zabudowa salonu na wymiar" loading="lazy" /></div>
           </article>
 
-          <!-- Pod klucz -->
-          <article class="offer-card bg-forest-800 grain text-cream-100 rounded-sm overflow-hidden group reveal reveal-delay-1">
-            <div class="relative aspect-[16/10] overflow-hidden">
-              <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1100&q=80" alt="Wnętrze wykończone pod klucz" class="w-full h-full object-cover opacity-90" loading="lazy" />
-              <span class="absolute top-5 left-5 bg-copper-500 text-white text-[11px] font-semibold tracking-[0.2em] uppercase px-4 py-2">04 · Pod klucz</span>
+          <article class="offer-item dark reveal">
+            <div class="offer-body">
+              <div class="idx"><span>Pod klucz</span><span class="big">04</span></div>
+              <h3>Realizacje pod klucz</h3>
+              <p>Kompleksowe umeblowanie domu, apartamentu lub lokalu użytkowego w ramach jednej, skoordynowanej realizacji. Przejmujemy pełną odpowiedzialność za meble i dostosowujemy się do harmonogramu inwestycji.</p>
+              <ul class="chips"><li>Jeden opiekun projektu</li><li>Ustalony harmonogram</li><li>Współpraca B2B</li><li>Faktura VAT</li></ul>
+              <a href="#kontakt" class="btn btn-light" data-service="Realizacja pod klucz">Porozmawiajmy o projekcie<svg><use href="#i-arrow"/></svg></a>
             </div>
-            <div class="p-8 lg:p-10">
-              <h3 class="font-serif text-3xl font-semibold">Realizacje pod klucz</h3>
-              <p class="mt-4 text-cream-100/75 leading-relaxed">
-                Kompleksowe umeblowanie domu, apartamentu lub lokalu użytkowego w ramach jednej, skoordynowanej realizacji. Dla firm wykończeniowych i deweloperów jesteśmy sprawdzonym podwykonawcą: przejmujemy pełną odpowiedzialność za meble, dostosowujemy się do harmonogramu i współpracujemy z pozostałymi ekipami na budowie.
-              </p>
-              <ul class="mt-6 grid grid-cols-2 gap-y-2 gap-x-4 text-sm text-cream-100/80">
-                <li><i class="fa-solid fa-check text-copper-400 mr-2"></i>Jeden opiekun projektu</li>
-                <li><i class="fa-solid fa-check text-copper-400 mr-2"></i>Ustalony harmonogram</li>
-                <li><i class="fa-solid fa-check text-copper-400 mr-2"></i>Współpraca B2B</li>
-                <li><i class="fa-solid fa-check text-copper-400 mr-2"></i>Faktura VAT</li>
-              </ul>
-              <a href="#kontakt" data-service="Realizacja pod klucz" class="service-link inline-flex items-center gap-3 mt-8 text-copper-300 font-semibold text-sm tracking-[0.12em] uppercase group-hover:text-copper-400 transition">
-                Nawiąż współpracę <i class="fa-solid fa-arrow-right-long transition-transform group-hover:translate-x-2"></i>
-              </a>
-            </div>
+            <div class="offer-media"><img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1100&q=80" alt="Wnętrze wykończone pod klucz" loading="lazy" /></div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Pasek B2B -->
-    <section class="relative py-20 overflow-hidden bg-forest-950">
-      <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=2000&q=70" alt="" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover opacity-20" loading="lazy" />
-      <div class="relative max-w-5xl mx-auto px-5 lg:px-8 text-center">
-        <p class="ornament text-copper-400 text-xs font-semibold tracking-widest2 uppercase mb-5 reveal">Dla firm wykończeniowych i architektów</p>
-        <h2 class="font-serif text-cream-100 text-3xl sm:text-5xl leading-tight font-medium reveal reveal-delay-1">
-          Szukasz rzetelnego partnera do realizacji mebli w Twoich inwestycjach?
-        </h2>
-        <p class="mt-6 text-cream-100/70 max-w-2xl mx-auto reveal reveal-delay-2">
-          Oferujemy stałe warunki współpracy, priorytetowe terminy, wsparcie projektowe i pełną dokumentację techniczną. Twoi klienci zyskują wyjątkowe meble, a Ty – pewność, że projekt zostanie zamknięty na czas.
-        </p>
-        <a href="#kontakt" data-service="Współpraca B2B" class="service-link btn-copper inline-block mt-10 text-white text-[13px] font-semibold tracking-[0.15em] uppercase px-9 py-4 rounded-sm reveal reveal-delay-3">
-          Porozmawiajmy o współpracy
-        </a>
+    <!-- ========================= PROCES ========================= -->
+    <section class="section process" id="proces">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow light reveal">Jak pracujemy</span>
+            <h2 class="h2 reveal d1">Od pomysłu do montażu w <span class="s" style="color:#D9B48E">4 krokach</span>.</h2>
+          </div>
+          <p class="lead reveal d2">Pierwsza konsultacja, pomiar i wstępna wycena są bezpłatne i do niczego nie zobowiązują.</p>
+        </div>
+        <div class="steps">
+          <div class="step reveal"><svg class="ico"><use href="#i-ruler"/></svg><span class="n">01</span><h3>Konsultacja i pomiar</h3><p>Poznajemy Twoje potrzeby, styl i budżet. Wykonujemy precyzyjny pomiar pomieszczenia.</p></div>
+          <div class="step reveal d1"><svg class="ico"><use href="#i-pen"/></svg><span class="n">02</span><h3>Projekt i wycena</h3><p>Przygotowujemy wizualizację 3D, dobieramy materiały i przedstawiamy przejrzystą wycenę.</p></div>
+          <div class="step reveal d2"><svg class="ico"><use href="#i-saw"/></svg><span class="n">03</span><h3>Produkcja</h3><p>Meble powstają w naszej pracowni na nowoczesnych maszynach, pod okiem doświadczonych stolarzy.</p></div>
+          <div class="step reveal d3"><svg class="ico"><use href="#i-key"/></svg><span class="n">04</span><h3>Montaż pod klucz</h3><p>Montujemy, regulujemy i sprzątamy po sobie. Odbierasz gotowe wnętrze – bez stresu.</p></div>
+        </div>
       </div>
     </section>
 
-    <!-- ============================================================
-         4. REALIZACJE (PORTFOLIO)
-    ============================================================ -->
-    <section id="realizacje" class="py-24 lg:py-32 bg-cream-100">
-      <div class="max-w-7xl mx-auto px-5 lg:px-8">
-        <div class="text-center max-w-2xl mx-auto mb-12">
-          <p class="ornament text-copper-600 text-xs font-semibold tracking-widest2 uppercase mb-5 reveal">Realizacje</p>
-          <h2 class="font-serif text-4xl sm:text-5xl lg:text-[3.4rem] leading-[1.08] text-forest-800 font-medium reveal reveal-delay-1">
-            Nasze projekty mówią <em class="text-copper-600">same za siebie</em>
-          </h2>
-          <p class="mt-6 text-ink/70 reveal reveal-delay-2">Każda realizacja to inna historia, inne wnętrze i ten sam standard jakości. Zobacz wybrane projekty z naszego portfolio.</p>
-        </div>
-
-        <!-- Filtry -->
-        <div class="flex flex-wrap justify-center gap-3 mb-12 reveal" role="group" aria-label="Filtruj realizacje">
-          <button class="filter-btn active border border-forest-800/25 text-forest-800 text-xs font-semibold tracking-[0.15em] uppercase px-5 py-2.5 rounded-full transition hover:border-forest-800" data-filter="all">Wszystkie</button>
-          <button class="filter-btn border border-forest-800/25 text-forest-800 text-xs font-semibold tracking-[0.15em] uppercase px-5 py-2.5 rounded-full transition hover:border-forest-800" data-filter="kuchnie">Kuchnie</button>
-          <button class="filter-btn border border-forest-800/25 text-forest-800 text-xs font-semibold tracking-[0.15em] uppercase px-5 py-2.5 rounded-full transition hover:border-forest-800" data-filter="szafy">Szafy</button>
-          <button class="filter-btn border border-forest-800/25 text-forest-800 text-xs font-semibold tracking-[0.15em] uppercase px-5 py-2.5 rounded-full transition hover:border-forest-800" data-filter="zabudowy">Zabudowy</button>
+    <!-- ========================= REALIZACJE ========================= -->
+    <section class="section" id="realizacje">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow reveal">Realizacje</span>
+            <h2 class="h2 reveal d1">Projekty, które <span class="s">mówią</span> same za siebie.</h2>
+          </div>
+          <div class="filters reveal d2" role="group" aria-label="Filtruj realizacje">
+            <button class="filter-btn active" data-filter="all">Wszystkie</button>
+            <button class="filter-btn" data-filter="kuchnie">Kuchnie</button>
+            <button class="filter-btn" data-filter="szafy">Szafy</button>
+            <button class="filter-btn" data-filter="zabudowy">Zabudowy</button>
+          </div>
         </div>
 
         <!--
-          SIATKA PORTFOLIO
-          Aby dodać własne zdjęcia: wrzuć pliki do folderu /img w repozytorium
+          ZDJĘCIA REALIZACJI
+          Aby dodać własne zdjęcia: wrzuć pliki do folderu /img
           i zamień adres w atrybucie src, np. src="img/kuchnia-1.jpg".
         -->
-        <div id="portfolioGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 auto-rows-[280px]">
-          <figure class="portfolio-item relative rounded-sm lg:row-span-2" data-category="kuchnie" tabindex="0">
-            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80" alt="Kuchnia z wyspą w odcieniach bieli i drewna" class="w-full h-full object-cover" loading="lazy" />
-            <figcaption class="portfolio-caption absolute inset-x-0 bottom-0 p-6 bg-gradient-to-t from-forest-950/90 to-transparent text-cream-100">
-              <span class="text-[10px] tracking-widest2 uppercase text-copper-300">Kuchnia · Warszawa</span>
-              <h3 class="font-serif text-2xl mt-1">Kuchnia z wyspą i fornirem dębowym</h3>
-            </figcaption>
-          </figure>
-          <figure class="portfolio-item relative rounded-sm" data-category="zabudowy" tabindex="0">
-            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80" alt="Zabudowa salonu" class="w-full h-full object-cover" loading="lazy" />
-            <figcaption class="portfolio-caption absolute inset-x-0 bottom-0 p-6 bg-gradient-to-t from-forest-950/90 to-transparent text-cream-100">
-              <span class="text-[10px] tracking-widest2 uppercase text-copper-300">Salon · Apartament</span>
-              <h3 class="font-serif text-2xl mt-1">Ściana RTV z lamelami</h3>
-            </figcaption>
-          </figure>
-          <figure class="portfolio-item relative rounded-sm" data-category="szafy" tabindex="0">
-            <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=900&q=80" alt="Garderoba na wymiar" class="w-full h-full object-cover" loading="lazy" />
-            <figcaption class="portfolio-caption absolute inset-x-0 bottom-0 p-6 bg-gradient-to-t from-forest-950/90 to-transparent text-cream-100">
-              <span class="text-[10px] tracking-widest2 uppercase text-copper-300">Garderoba · Dom jednorodzinny</span>
-              <h3 class="font-serif text-2xl mt-1">Garderoba walk-in z LED</h3>
-            </figcaption>
-          </figure>
-          <figure class="portfolio-item relative rounded-sm" data-category="kuchnie" tabindex="0">
-            <img src="https://images.unsplash.com/photo-1565538810643-b5bdb714032a?auto=format&fit=crop&w=900&q=80" alt="Ciemna nowoczesna kuchnia" class="w-full h-full object-cover" loading="lazy" />
-            <figcaption class="portfolio-caption absolute inset-x-0 bottom-0 p-6 bg-gradient-to-t from-forest-950/90 to-transparent text-cream-100">
-              <span class="text-[10px] tracking-widest2 uppercase text-copper-300">Kuchnia · Loft</span>
-              <h3 class="font-serif text-2xl mt-1">Kuchnia bezuchwytowa w grafitach</h3>
-            </figcaption>
-          </figure>
-          <figure class="portfolio-item relative rounded-sm lg:row-span-2" data-category="zabudowy" tabindex="0">
-            <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80" alt="Wnętrze pod klucz" class="w-full h-full object-cover" loading="lazy" />
-            <figcaption class="portfolio-caption absolute inset-x-0 bottom-0 p-6 bg-gradient-to-t from-forest-950/90 to-transparent text-cream-100">
-              <span class="text-[10px] tracking-widest2 uppercase text-copper-300">Pod klucz · Rezydencja</span>
-              <h3 class="font-serif text-2xl mt-1">Kompleksowa zabudowa domu</h3>
-            </figcaption>
-          </figure>
-          <figure class="portfolio-item relative rounded-sm" data-category="kuchnie" tabindex="0">
-            <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=80" alt="Jasna kuchnia klasyczna" class="w-full h-full object-cover" loading="lazy" />
-            <figcaption class="portfolio-caption absolute inset-x-0 bottom-0 p-6 bg-gradient-to-t from-forest-950/90 to-transparent text-cream-100">
-              <span class="text-[10px] tracking-widest2 uppercase text-copper-300">Kuchnia · Mieszkanie</span>
-              <h3 class="font-serif text-2xl mt-1">Jasna kuchnia w stylu modern classic</h3>
-            </figcaption>
-          </figure>
-          <figure class="portfolio-item relative rounded-sm" data-category="szafy" tabindex="0">
-            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=80" alt="Sypialnia z zabudową" class="w-full h-full object-cover" loading="lazy" />
-            <figcaption class="portfolio-caption absolute inset-x-0 bottom-0 p-6 bg-gradient-to-t from-forest-950/90 to-transparent text-cream-100">
-              <span class="text-[10px] tracking-widest2 uppercase text-copper-300">Sypialnia · Apartament</span>
-              <h3 class="font-serif text-2xl mt-1">Szafa z frontami ryflowanymi</h3>
-            </figcaption>
-          </figure>
-          <figure class="portfolio-item relative rounded-sm" data-category="zabudowy" tabindex="0">
-            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=900&q=80" alt="Elegancki salon z meblami na wymiar" class="w-full h-full object-cover" loading="lazy" />
-            <figcaption class="portfolio-caption absolute inset-x-0 bottom-0 p-6 bg-gradient-to-t from-forest-950/90 to-transparent text-cream-100">
-              <span class="text-[10px] tracking-widest2 uppercase text-copper-300">Salon · Dom</span>
-              <h3 class="font-serif text-2xl mt-1">Biblioteczka i zabudowa salonu</h3>
-            </figcaption>
-          </figure>
+        <div class="gallery" id="gallery">
+          <button class="g-item g1 reveal" data-cat="kuchnie"><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=1200&q=80" alt="Kuchnia z wyspą i fornirem dębowym" loading="lazy" /><span class="cap"><span><small>Kuchnia</small><strong>Kuchnia z wyspą i fornirem dębowym</strong></span><span class="plus"><svg class="ico" style="width:16px;height:16px"><use href="#i-plus"/></svg></span></span></button>
+          <button class="g-item g2 reveal d1" data-cat="zabudowy"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80" alt="Ściana RTV z lamelami" loading="lazy" /><span class="cap"><span><small>Salon</small><strong>Ściana RTV z lamelami</strong></span><span class="plus"><svg class="ico" style="width:16px;height:16px"><use href="#i-plus"/></svg></span></span></button>
+          <button class="g-item g3 reveal d2" data-cat="szafy"><img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=900&q=80" alt="Garderoba walk-in z oświetleniem LED" loading="lazy" /><span class="cap"><span><small>Garderoba</small><strong>Garderoba walk-in z LED</strong></span><span class="plus"><svg class="ico" style="width:16px;height:16px"><use href="#i-plus"/></svg></span></span></button>
+          <button class="g-item g4 reveal" data-cat="kuchnie"><img src="https://images.unsplash.com/photo-1565538810643-b5bdb714032a?auto=format&fit=crop&w=900&q=80" alt="Kuchnia bezuchwytowa w grafitach" loading="lazy" /><span class="cap"><span><small>Kuchnia</small><strong>Kuchnia bezuchwytowa w grafitach</strong></span><span class="plus"><svg class="ico" style="width:16px;height:16px"><use href="#i-plus"/></svg></span></span></button>
+          <button class="g-item g5 reveal d1" data-cat="zabudowy"><img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80" alt="Kompleksowa zabudowa domu" loading="lazy" /><span class="cap"><span><small>Pod klucz</small><strong>Kompleksowa zabudowa domu</strong></span><span class="plus"><svg class="ico" style="width:16px;height:16px"><use href="#i-plus"/></svg></span></span></button>
+          <button class="g-item g6 reveal d2" data-cat="kuchnie"><img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=80" alt="Jasna kuchnia w stylu modern classic" loading="lazy" /><span class="cap"><span><small>Kuchnia</small><strong>Jasna kuchnia modern classic</strong></span><span class="plus"><svg class="ico" style="width:16px;height:16px"><use href="#i-plus"/></svg></span></span></button>
+          <button class="g-item g7 reveal" data-cat="szafy"><img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=80" alt="Sypialnia z szafą z frontami ryflowanymi" loading="lazy" /><span class="cap"><span><small>Sypialnia</small><strong>Szafa z frontami ryflowanymi</strong></span><span class="plus"><svg class="ico" style="width:16px;height:16px"><use href="#i-plus"/></svg></span></span></button>
+          <button class="g-item g8 reveal d1" data-cat="zabudowy"><img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1200&q=80" alt="Biblioteczka i zabudowa salonu" loading="lazy" /><span class="cap"><span><small>Salon</small><strong>Biblioteczka i zabudowa salonu</strong></span><span class="plus"><svg class="ico" style="width:16px;height:16px"><use href="#i-plus"/></svg></span></span></button>
         </div>
 
-        <div class="text-center mt-14 reveal">
-          <a href="https://www.instagram.com/miragemeble/" target="_blank" rel="noopener" class="inline-flex items-center gap-3 text-forest-800 font-semibold text-sm tracking-[0.12em] uppercase hover:text-copper-600 transition">
-            <i class="fa-brands fa-instagram text-lg"></i> Więcej realizacji na Instagramie
-          </a>
+        <div class="center reveal">
+          <a href="https://www.instagram.com/miragemeble/" target="_blank" rel="noopener" class="btn btn-ghost"><svg class="ico"><use href="#i-ig"/></svg>Więcej realizacji na Instagramie</a>
         </div>
       </div>
     </section>
 
-    <!-- Lightbox -->
-    <div id="lightbox" class="fixed inset-0 z-[60] bg-forest-950/95 opacity-0 pointer-events-none flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Podgląd realizacji">
-      <button id="lbClose" class="absolute top-5 right-5 w-12 h-12 text-cream-100 text-2xl hover:text-copper-400" aria-label="Zamknij"><i class="fa-solid fa-xmark"></i></button>
-      <button id="lbPrev" class="absolute left-3 sm:left-6 w-12 h-12 text-cream-100 text-2xl hover:text-copper-400" aria-label="Poprzednie zdjęcie"><i class="fa-solid fa-chevron-left"></i></button>
-      <button id="lbNext" class="absolute right-3 sm:right-6 w-12 h-12 text-cream-100 text-2xl hover:text-copper-400" aria-label="Następne zdjęcie"><i class="fa-solid fa-chevron-right"></i></button>
-      <figure class="max-w-5xl w-full">
-        <img id="lbImg" src="" alt="" class="w-full max-h-[78vh] object-contain rounded-sm" />
-        <figcaption id="lbCaption" class="text-center text-cream-100 font-serif text-2xl mt-5"></figcaption>
-      </figure>
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Podgląd zdjęcia">
+      <button class="lb-btn lb-close" id="lbClose" aria-label="Zamknij"><svg class="ico"><use href="#i-x"/></svg></button>
+      <button class="lb-btn lb-prev" id="lbPrev" aria-label="Poprzednie zdjęcie"><svg class="ico"><use href="#i-left"/></svg></button>
+      <button class="lb-btn lb-next" id="lbNext" aria-label="Następne zdjęcie"><svg class="ico"><use href="#i-right"/></svg></button>
+      <figure><img id="lbImg" src="" alt="" /><figcaption id="lbCap"></figcaption></figure>
     </div>
 
-    <!-- ============================================================
-         5. OPINIE
-    ============================================================ -->
-    <section id="opinie" class="py-24 lg:py-32 bg-cream-50 relative overflow-hidden">
-      <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-copper-300/10 blur-3xl pointer-events-none"></div>
-      <div class="max-w-7xl mx-auto px-5 lg:px-8 relative">
-        <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-10 mb-14">
-          <div class="max-w-2xl">
-            <p class="ornament ornament-left text-copper-600 text-xs font-semibold tracking-widest2 uppercase mb-5 reveal">Opinie klientów</p>
-            <h2 class="font-serif text-4xl sm:text-5xl lg:text-[3.4rem] leading-[1.08] text-forest-800 font-medium reveal reveal-delay-1">
-              Zaufanie budujemy <em class="text-copper-600">każdym projektem</em>
-            </h2>
+    <!-- ========================= B2B ========================= -->
+    <section class="b2b">
+      <div class="wrap">
+        <div class="b2b-card reveal">
+          <div class="b2b-body">
+            <span class="eyebrow light">Dla firm wykończeniowych i architektów</span>
+            <h2>Szukasz rzetelnego partnera do <span class="s">Twoich inwestycji</span>?</h2>
+            <p>Oferujemy stałe warunki współpracy, priorytetowe terminy, wsparcie projektowe i pełną dokumentację techniczną. Twoi klienci zyskują wyjątkowe meble, a Ty – pewność, że projekt zostanie zamknięty na czas.</p>
+            <ul class="b2b-list">
+              <li><svg class="ico"><use href="#i-check"/></svg>Stałe warunki współpracy</li>
+              <li><svg class="ico"><use href="#i-check"/></svg>Priorytetowe terminy</li>
+              <li><svg class="ico"><use href="#i-check"/></svg>Wsparcie projektowe</li>
+              <li><svg class="ico"><use href="#i-check"/></svg>Dokumentacja techniczna</li>
+            </ul>
+            <a href="#kontakt" class="btn btn-light" id="b2bBtn">Porozmawiajmy o współpracy<svg><use href="#i-arrow"/></svg></a>
           </div>
+          <div class="b2b-media"><img src="img/mirage-plakat.jpg" alt="Mirage Meble – kuchnia w zieleni i drewnie" loading="lazy" /></div>
+        </div>
+      </div>
+    </section>
 
-          <!-- Podsumowanie ocen -->
-          <div class="flex flex-wrap gap-4 reveal reveal-delay-2">
-            <a href="https://g.page/r/CRh9s3Dae9KcEBM" target="_blank" rel="noopener" class="flex items-center gap-4 bg-white px-6 py-4 rounded-sm shadow-sm hover:shadow-md transition">
-              <svg class="w-9 h-9" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>
-              <div>
-                <p class="font-semibold text-forest-800">Opinie w Google</p>
-                <p class="text-xs text-ink/60">Zobacz wizytówkę <i class="fa-solid fa-arrow-up-right-from-square ml-1 text-[10px]"></i></p>
-              </div>
-            </a>
-            <a href="https://www.oferteo.pl/mirage-meble-adam-wegrzynski/firma/5314224" target="_blank" rel="noopener" class="flex items-center gap-4 bg-white px-6 py-4 rounded-sm shadow-sm hover:shadow-md transition">
-              <span class="w-9 h-9 rounded-full bg-[#F28C28] text-white font-bold flex items-center justify-center text-lg" aria-hidden="true">O</span>
-              <div>
-                <p class="flex items-center gap-2"><span class="font-bold text-xl text-forest-800">5,0</span><span class="text-copper-500 text-sm"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span></p>
-                <p class="text-xs text-ink/60">24 opinie w Oferteo</p>
-              </div>
-            </a>
+    <!-- ========================= OPINIE ========================= -->
+    <section class="section reviews" id="opinie">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow reveal">Opinie klientów</span>
+            <h2 class="h2 reveal d1">Zaufanie budujemy <span class="s">każdym</span> projektem.</h2>
           </div>
+          <p class="lead reveal d2">Klienci oceniają nas w serwisie Oferteo. Najczęściej doceniają te trzy rzeczy.</p>
         </div>
 
         <!--
           Tu można dodać karty z prawdziwymi opiniami klientów (imię, treść, źródło).
           Na razie sekcja pokazuje podsumowanie ocen z Oferteo (5,0 / 24 opinie).
         -->
-        <div class="grid lg:grid-cols-4 gap-6">
-          <div class="bg-forest-800 grain text-cream-100 p-8 rounded-sm flex flex-col justify-center reveal">
-            <p class="font-serif text-7xl text-copper-400 leading-none">5,0</p>
-            <p class="text-copper-400 mt-3"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></p>
-            <p class="mt-4 text-sm text-cream-100/75 leading-relaxed">Średnia ocena z <strong class="text-cream-100">24 opinii</strong> klientów w serwisie Oferteo.</p>
+        <div class="reviews-grid">
+          <div class="score-card reveal">
+            <span class="eyebrow">Oferteo</span>
+            <div class="big" style="margin-top:22px">5,0</div>
+            <div class="stars" aria-label="5 na 5 gwiazdek">★★★★★</div>
+            <p>Średnia ocena z <b style="color:var(--ink)">24 opinii</b> klientów w serwisie Oferteo.</p>
+            <div class="btns">
+              <a href="https://www.oferteo.pl/mirage-meble-adam-wegrzynski/firma/5314224" target="_blank" rel="noopener" class="btn btn-dark">Przeczytaj opinie<svg><use href="#i-arrow"/></svg></a>
+              <a href="https://g.page/r/CRh9s3Dae9KcEBM" target="_blank" rel="noopener" class="btn btn-ghost"><svg class="ico"><use href="#i-google"/></svg>Opinie w Google</a>
+            </div>
           </div>
-          <article class="review-card bg-white p-8 rounded-sm reveal reveal-delay-1">
-            <span class="w-12 h-12 rounded-full bg-forest-800 text-copper-400 flex items-center justify-center"><i class="fa-solid fa-gem"></i></span>
-            <h3 class="font-serif text-2xl text-forest-800 font-semibold mt-6">Jakość wykonania</h3>
-            <p class="mt-3 text-ink/70 leading-relaxed text-sm">Klienci najczęściej doceniają staranność i dbałość o detale – od spasowania frontów po wykończenie krawędzi.</p>
-          </article>
-          <article class="review-card bg-white p-8 rounded-sm reveal reveal-delay-2">
-            <span class="w-12 h-12 rounded-full bg-forest-800 text-copper-400 flex items-center justify-center"><i class="fa-solid fa-scale-balanced"></i></span>
-            <h3 class="font-serif text-2xl text-forest-800 font-semibold mt-6">Uczciwa cena</h3>
-            <p class="mt-3 text-ink/70 leading-relaxed text-sm">Przejrzysta wycena i rozsądny stosunek ceny do jakości – bez ukrytych kosztów.</p>
-          </article>
-          <article class="review-card bg-white p-8 rounded-sm reveal reveal-delay-3">
-            <span class="w-12 h-12 rounded-full bg-forest-800 text-copper-400 flex items-center justify-center"><i class="fa-regular fa-calendar-check"></i></span>
-            <h3 class="font-serif text-2xl text-forest-800 font-semibold mt-6">Terminowość</h3>
-            <p class="mt-3 text-ink/70 leading-relaxed text-sm">Realizacje kończone zgodnie z harmonogramem, a montaż sprawny i czysty.</p>
-          </article>
+          <div class="qualities">
+            <div class="quality reveal d1"><span class="q-ico"><svg class="ico"><use href="#i-gem"/></svg></span><div><h3>Jakość wykonania</h3><p>Klienci najczęściej doceniają staranność i dbałość o detale – od spasowania frontów po wykończenie krawędzi.</p></div></div>
+            <div class="quality reveal d2"><span class="q-ico"><svg class="ico"><use href="#i-wallet"/></svg></span><div><h3>Uczciwa cena</h3><p>Przejrzysta wycena i rozsądny stosunek ceny do jakości – bez ukrytych kosztów.</p></div></div>
+            <div class="quality reveal d3"><span class="q-ico"><svg class="ico"><use href="#i-cal"/></svg></span><div><h3>Terminowość</h3><p>Realizacje kończone zgodnie z harmonogramem, a montaż sprawny i czysty.</p></div></div>
+          </div>
+          <div class="review-cta reveal">
+            <p>Jesteś naszym klientem? Twoja opinia w Google pomaga innym podjąć dobrą decyzję – dziękujemy!</p>
+            <a href="https://g.page/r/CRh9s3Dae9KcEBM/review" target="_blank" rel="noopener" class="btn btn-dark"><svg class="ico"><use href="#i-star"/></svg>Wystaw nam opinię</a>
+          </div>
         </div>
-
-        <div class="flex flex-col sm:flex-row justify-center gap-4 mt-10 reveal">
-          <a href="https://g.page/r/CRh9s3Dae9KcEBM" target="_blank" rel="noopener" class="btn-outline border border-forest-800/30 text-forest-800 text-xs font-semibold tracking-[0.15em] uppercase px-7 py-3.5 rounded-sm text-center hover:!text-copper-600">
-            <i class="fa-brands fa-google mr-2"></i> Opinie w Google
-          </a>
-          <a href="https://www.oferteo.pl/mirage-meble-adam-wegrzynski/firma/5314224" target="_blank" rel="noopener" class="btn-outline border border-forest-800/30 text-forest-800 text-xs font-semibold tracking-[0.15em] uppercase px-7 py-3.5 rounded-sm text-center hover:!text-copper-600">
-            <i class="fa-solid fa-award mr-2"></i> Przeczytaj 24 opinie w Oferteo
-          </a>
-          <a href="https://g.page/r/CRh9s3Dae9KcEBM/review" target="_blank" rel="noopener" class="btn-copper text-white text-xs font-semibold tracking-[0.15em] uppercase px-7 py-3.5 rounded-sm text-center">
-            <i class="fa-solid fa-pen-to-square mr-2"></i> Wystaw nam opinię
-          </a>
-        </div>
-        <p class="text-center text-sm text-ink/60 mt-5 reveal">Jesteś naszym klientem? Twoja opinia w Google pomaga innym podjąć dobrą decyzję – dziękujemy!</p>
       </div>
     </section>
 
-    <!-- ============================================================
-         6. KONTAKT
-    ============================================================ -->
-    <section id="kontakt" class="py-24 lg:py-32 bg-forest-800 grain text-cream-100 relative overflow-hidden">
-      <div class="absolute -bottom-40 -left-40 w-[30rem] h-[30rem] rounded-full bg-copper-500/10 blur-3xl pointer-events-none"></div>
-      <div class="max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-5 gap-16 relative">
-        <!-- Dane kontaktowe -->
-        <div class="lg:col-span-2">
-          <p class="ornament ornament-left text-copper-400 text-xs font-semibold tracking-widest2 uppercase mb-5 reveal">Kontakt</p>
-          <h2 class="font-serif text-4xl sm:text-5xl leading-[1.08] font-medium reveal reveal-delay-1">
-            Porozmawiajmy o <em class="text-copper-400">Twoim wnętrzu</em>
-          </h2>
-          <p class="mt-6 text-cream-100/70 leading-relaxed reveal reveal-delay-2">
-            Opowiedz nam o swoim pomyśle – odpowiemy najszybciej, jak to możliwe – zwykle tego samego dnia roboczego. Pierwsza konsultacja, pomiar i wstępna wycena są całkowicie bezpłatne i do niczego nie zobowiązują.
-          </p>
-
-          <ul class="mt-10 space-y-6 reveal reveal-delay-3">
-            <li class="flex gap-5">
-              <span class="w-12 h-12 shrink-0 rounded-full border border-copper-500/50 text-copper-400 flex items-center justify-center"><i class="fa-solid fa-phone"></i></span>
-              <div>
-                <p class="text-[11px] tracking-[0.2em] uppercase text-cream-100/50">Telefon</p>
-                <a href="tel:+48883000798" class="text-lg hover:text-copper-300 transition">+48 883 000 798</a>
-              </div>
-            </li>
-            <li class="flex gap-5">
-              <span class="w-12 h-12 shrink-0 rounded-full border border-copper-500/50 text-copper-400 flex items-center justify-center"><i class="fa-solid fa-envelope"></i></span>
-              <div>
-                <p class="text-[11px] tracking-[0.2em] uppercase text-cream-100/50">E-mail</p>
-                <a href="mailto:meble.mirage24@gmail.com" class="text-lg hover:text-copper-300 transition break-all">meble.mirage24@gmail.com</a>
-              </div>
-            </li>
-            <li class="flex gap-5">
-              <span class="w-12 h-12 shrink-0 rounded-full border border-copper-500/50 text-copper-400 flex items-center justify-center"><i class="fa-solid fa-location-dot"></i></span>
-              <div>
-                <p class="text-[11px] tracking-[0.2em] uppercase text-cream-100/50">Pracownia</p>
-                <a href="https://www.google.com/maps/search/?api=1&query=Jesienna+87%2F89+Cz%C4%99stochowa" target="_blank" rel="noopener" class="text-lg hover:text-copper-300 transition">ul. Jesienna 87/89, Częstochowa</a>
-              </div>
-            </li>
-            <li class="flex gap-5">
-              <span class="w-12 h-12 shrink-0 rounded-full border border-copper-500/50 text-copper-400 flex items-center justify-center"><i class="fa-regular fa-clock"></i></span>
-              <div>
-                <p class="text-[11px] tracking-[0.2em] uppercase text-cream-100/50">Godziny pracy</p>
-                <p class="text-lg">Poniedziałek – piątek: 8:00 – 17:00</p>
-              </div>
-            </li>
-            <li class="flex gap-5">
-              <span class="w-12 h-12 shrink-0 rounded-full border border-copper-500/50 text-copper-400 flex items-center justify-center"><i class="fa-solid fa-map-location-dot"></i></span>
-              <div>
-                <p class="text-[11px] tracking-[0.2em] uppercase text-cream-100/50">Obszar działania</p>
-                <p class="text-lg">Częstochowa, Katowice i Śląsk, Łódź, Warszawa, Wrocław oraz okolice</p>
-              </div>
-            </li>
-          </ul>
-
-          <a href="https://www.facebook.com/share/1EE3BahG1x/" target="_blank" rel="noopener" class="btn-frame group mt-10 inline-flex items-center gap-5 border border-copper-500 text-cream-100 px-7 py-4 rounded-sm reveal">
-            <i class="fa-solid fa-arrow-right-long text-copper-400 transition-transform group-hover:translate-x-1"></i>
-            <span class="text-[13px] tracking-[0.14em] leading-snug">Napisz do nas<br />w wiadomości prywatnej</span>
-          </a>
-
-          <div class="mt-8 flex gap-3 reveal">
-            <a href="https://www.facebook.com/share/1EE3BahG1x/" target="_blank" rel="noopener" aria-label="Facebook" class="w-11 h-11 rounded-full bg-cream-100/10 hover:bg-copper-500 flex items-center justify-center transition"><i class="fa-brands fa-facebook-f"></i></a>
-            <a href="https://www.instagram.com/miragemeble/" target="_blank" rel="noopener" aria-label="Instagram" class="w-11 h-11 rounded-full bg-cream-100/10 hover:bg-copper-500 flex items-center justify-center transition"><i class="fa-brands fa-instagram"></i></a>
-            <a href="https://wa.me/48883000798" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-11 h-11 rounded-full bg-cream-100/10 hover:bg-copper-500 flex items-center justify-center transition"><i class="fa-brands fa-whatsapp"></i></a>
-          </div>
+    <!-- ========================= FAQ ========================= -->
+    <section class="section" id="faq">
+      <div class="wrap faq-grid">
+        <div>
+          <span class="eyebrow reveal">Najczęstsze pytania</span>
+          <h2 class="h2 reveal d1">Zanim <span class="s">zapytasz</span>…</h2>
+          <p class="lead reveal d2" style="margin-top:20px">Nie znalazłeś odpowiedzi? Zadzwoń pod <a href="tel:+48883000798" style="color:var(--ink);font-weight:700">+48 883 000 798</a> – chętnie pomożemy.</p>
         </div>
+        <div class="faq-list reveal d1">
+          <details open>
+            <summary>Ile kosztuje wycena i pomiar?<span class="pm"><svg class="ico" style="width:16px;height:16px"><use href="#i-plus"/></svg></span></summary>
+            <p>Pierwsza konsultacja, pomiar i wstępna wycena są całkowicie bezpłatne i do niczego nie zobowiązują.</p>
+          </details>
+          <details>
+            <summary>Czy zobaczę projekt przed produkcją?<span class="pm"><svg class="ico" style="width:16px;height:16px"><use href="#i-plus"/></svg></span></summary>
+            <p>Tak. Przygotowujemy wizualizację 3D, dzięki której widzisz układ, kolory i materiały, zanim meble trafią do produkcji. Zmiany wprowadzamy na etapie projektu.</p>
+          </details>
+          <details>
+            <summary>Jak długo trwa realizacja?<span class="pm"><svg class="ico" style="width:16px;height:16px"><use href="#i-plus"/></svg></span></summary>
+            <p>Termin zależy od wielkości projektu i wybranych materiałów. Podajemy go razem z wyceną i trzymamy się ustalonego harmonogramu.</p>
+          </details>
+          <details>
+            <summary>Na jakim obszarze działacie?<span class="pm"><svg class="ico" style="width:16px;height:16px"><use href="#i-plus"/></svg></span></summary>
+            <p>Nasza pracownia mieści się w Częstochowie. Realizujemy projekty w Częstochowie, Katowicach i na Śląsku, w Łodzi, Warszawie, Wrocławiu oraz okolicach.</p>
+          </details>
+          <details>
+            <summary>Czy współpracujecie z firmami?<span class="pm"><svg class="ico" style="width:16px;height:16px"><use href="#i-plus"/></svg></span></summary>
+            <p>Tak – współpracujemy z firmami wykończeniowymi, deweloperami, architektami i projektantami wnętrz. Oferujemy stałe warunki, priorytetowe terminy i fakturę VAT.</p>
+          </details>
+        </div>
+      </div>
+    </section>
 
-        <!-- Formularz -->
-        <div class="lg:col-span-3 reveal reveal-delay-1">
+    <!-- ========================= KONTAKT ========================= -->
+    <section class="contact" id="kontakt">
+      <div class="wrap">
+        <div class="contact-card reveal">
+          <div class="contact-info">
+            <span class="eyebrow light">Kontakt</span>
+            <h2>Porozmawiajmy o <span class="s">Twoim</span> wnętrzu.</h2>
+            <p>Opowiedz nam o swoim pomyśle – odpowiadamy zwykle tego samego dnia roboczego.</p>
+            <ul class="c-list">
+              <li><a href="tel:+48883000798"><span class="c-ico"><svg class="ico"><use href="#i-phone"/></svg></span><span><small>Telefon</small><strong>+48 883 000 798</strong></span></a></li>
+              <li><a href="mailto:meble.mirage24@gmail.com"><span class="c-ico"><svg class="ico"><use href="#i-mail"/></svg></span><span><small>E-mail</small><strong>meble.mirage24@gmail.com</strong></span></a></li>
+              <li><a href="https://www.google.com/maps/search/?api=1&query=Jesienna+87%2F89+Cz%C4%99stochowa" target="_blank" rel="noopener"><span class="c-ico"><svg class="ico"><use href="#i-pin"/></svg></span><span><small>Pracownia</small><strong>ul. Jesienna 87/89, Częstochowa</strong></span></a></li>
+              <li><div><span class="c-ico"><svg class="ico"><use href="#i-clock"/></svg></span><span><small>Godziny pracy</small><strong>Poniedziałek – piątek: 8:00 – 17:00</strong></span></div></li>
+              <li><div><span class="c-ico"><svg class="ico"><use href="#i-map"/></svg></span><span><small>Obszar działania</small><strong>Częstochowa, Katowice i Śląsk, Łódź, Warszawa, Wrocław</strong></span></div></li>
+            </ul>
+            <div class="socials">
+              <a class="social" href="https://www.facebook.com/share/1EE3BahG1x/" target="_blank" rel="noopener" aria-label="Facebook"><svg class="ico"><use href="#i-fb"/></svg></a>
+              <a class="social" href="https://www.instagram.com/miragemeble/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ico"><use href="#i-ig"/></svg></a>
+              <a class="social" href="https://wa.me/48883000798" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ico"><use href="#i-wa"/></svg></a>
+              <a class="social wide" href="https://www.facebook.com/share/1EE3BahG1x/" target="_blank" rel="noopener"><svg class="ico"><use href="#i-msg"/></svg>Napisz wiadomość</a>
+            </div>
+          </div>
+
           <!--
             FORMULARZ: wysyłka przez darmową usługę FormSubmit.co (bez zakładania konta).
             Przy pierwszym zgłoszeniu FormSubmit wyśle na adres firmowy e-mail z linkiem aktywacyjnym – trzeba go kliknąć jeden raz.
             Jeśli wysyłka się nie uda, formularz otworzy program pocztowy z gotową wiadomością.
           -->
-          <form id="contactForm" action="https://formsubmit.co/ajax/meble.mirage24@gmail.com" method="POST" novalidate class="bg-forest-900/60 border border-cream-100/10 backdrop-blur-sm p-8 sm:p-12 rounded-sm">
-            <h3 class="font-serif text-3xl">Zamów bezpłatną wycenę</h3>
-            <p class="text-sm text-cream-100/60 mt-2">Pola oznaczone * są wymagane.</p>
+          <form class="form" id="contactForm" action="https://formsubmit.co/ajax/meble.mirage24@gmail.com" method="POST" novalidate>
+            <h3>Zamów bezpłatną wycenę</h3>
+            <p class="hint">Pola oznaczone * są wymagane.</p>
 
-            <!-- Typ klienta -->
-            <div class="mt-8 flex gap-3" role="radiogroup" aria-label="Typ klienta">
-              <label class="flex-1 cursor-pointer">
-                <input type="radio" name="typ_klienta" value="Klient prywatny" class="peer sr-only" checked />
-                <span class="block text-center text-xs font-semibold tracking-[0.15em] uppercase py-3 border border-cream-100/25 rounded-sm transition peer-checked:bg-copper-500 peer-checked:border-copper-500 peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-copper-300">
-                  <i class="fa-solid fa-house mr-2"></i>Klient prywatny
-                </span>
-              </label>
-              <label class="flex-1 cursor-pointer">
-                <input type="radio" name="typ_klienta" value="Firma / B2B" class="peer sr-only" />
-                <span class="block text-center text-xs font-semibold tracking-[0.15em] uppercase py-3 border border-cream-100/25 rounded-sm transition peer-checked:bg-copper-500 peer-checked:border-copper-500 peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-copper-300">
-                  <i class="fa-solid fa-building mr-2"></i>Firma / B2B
-                </span>
-              </label>
+            <div class="seg" role="radiogroup" aria-label="Typ klienta">
+              <label><input type="radio" name="typ_klienta" value="Klient prywatny" checked /><span>Klient prywatny</span></label>
+              <label><input type="radio" name="typ_klienta" value="Firma / B2B" /><span>Firma / B2B</span></label>
             </div>
 
-            <div class="grid sm:grid-cols-2 gap-x-8 gap-y-6 mt-4">
+            <div class="fields">
               <div class="field">
-                <input type="text" id="name" name="imie" placeholder=" " required autocomplete="name" />
                 <label for="name">Imię i nazwisko *</label>
-                <p class="error-msg">Podaj imię i nazwisko.</p>
+                <input type="text" id="name" name="imie" required autocomplete="name" />
+                <span class="err">Podaj imię i nazwisko.</span>
               </div>
               <div class="field">
-                <input type="tel" id="phone" name="telefon" placeholder=" " autocomplete="tel" />
                 <label for="phone">Telefon</label>
-                <p class="error-msg">Podaj poprawny numer telefonu.</p>
+                <input type="tel" id="phone" name="telefon" autocomplete="tel" />
+                <span class="err">Podaj poprawny numer telefonu.</span>
               </div>
               <div class="field">
-                <input type="email" id="email" name="email" placeholder=" " required autocomplete="email" />
                 <label for="email">Adres e-mail *</label>
-                <p class="error-msg">Podaj poprawny adres e-mail.</p>
+                <input type="email" id="email" name="email" required autocomplete="email" />
+                <span class="err">Podaj poprawny adres e-mail.</span>
               </div>
               <div class="field">
+                <label for="service">Czego dotyczy zapytanie? *</label>
                 <select id="service" name="usluga" required>
-                  <option value="" disabled selected hidden></option>
+                  <option value="" selected disabled>Wybierz…</option>
                   <option>Meble kuchenne</option>
                   <option>Szafy i garderoby</option>
                   <option>Zabudowy wnętrz</option>
@@ -864,304 +918,241 @@
                   <option>Współpraca B2B</option>
                   <option>Inne</option>
                 </select>
-                <label for="service">Czego dotyczy zapytanie? *</label>
-                <i class="fa-solid fa-chevron-down absolute right-0 top-7 text-xs text-copper-400 pointer-events-none"></i>
-                <p class="error-msg">Wybierz rodzaj usługi.</p>
+                <span class="err">Wybierz rodzaj usługi.</span>
               </div>
-              <div class="field sm:col-span-2">
-                <textarea id="message" name="wiadomosc" rows="4" placeholder=" " required class="resize-none"></textarea>
+              <div class="field full">
                 <label for="message">Opisz krótko swój projekt *</label>
-                <p class="error-msg">Napisz kilka słów o projekcie (min. 10 znaków).</p>
+                <textarea id="message" name="wiadomosc" required placeholder="Np. kuchnia w kształcie L z wyspą, ok. 12 m², mieszkanie w Częstochowie…"></textarea>
+                <span class="err">Napisz kilka słów o projekcie (min. 10 znaków).</span>
               </div>
             </div>
 
-            <!-- Honeypot antyspam -->
-            <input type="text" name="_honey" class="hidden" tabindex="-1" autocomplete="off" />
+            <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" />
             <input type="hidden" name="_template" value="table" />
             <input type="hidden" name="_captcha" value="false" />
 
-            <label class="flex items-start gap-3 mt-8 text-xs text-cream-100/65 leading-relaxed cursor-pointer" id="consentWrap">
-              <input type="checkbox" id="consent" name="zgoda_rodo" required class="mt-0.5 w-4 h-4 accent-[#C68760] shrink-0" />
+            <label class="consent" id="consentWrap">
+              <input type="checkbox" id="consent" name="zgoda_rodo" value="tak" required />
               <span>Wyrażam zgodę na przetwarzanie moich danych osobowych przez Mirage Meble w celu odpowiedzi na zapytanie, zgodnie z RODO. *</span>
             </label>
-            <p id="consentError" class="hidden text-[#F0A58A] text-xs mt-2">Zgoda jest wymagana, abyśmy mogli odpowiedzieć.</p>
 
-            <button type="submit" id="submitBtn" class="btn-copper w-full mt-8 text-white text-[13px] font-semibold tracking-[0.18em] uppercase py-4 rounded-sm flex items-center justify-center gap-3">
-              <span>Wyślij zapytanie</span> <i class="fa-solid fa-paper-plane"></i>
-            </button>
+            <button type="submit" class="btn btn-dark" id="submitBtn">Wyślij zapytanie<svg><use href="#i-arrow"/></svg></button>
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
           </form>
+        </div>
+
+        <div class="map reveal">
+          <iframe title="Mapa – Mirage Meble, ul. Jesienna 87/89, Częstochowa" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=Jesienna%2087%2F89%2C%20Cz%C4%99stochowa&z=15&output=embed"></iframe>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- ============================================================
-       STOPKA
-  ============================================================ -->
-  <footer class="bg-forest-950 text-cream-100/60 pt-16 pb-8">
-    <div class="max-w-7xl mx-auto px-5 lg:px-8">
-      <div class="grid md:grid-cols-4 gap-10 pb-12 border-b border-cream-100/10">
-        <div class="md:col-span-2">
-          <a href="#home" class="inline-block" aria-label="Mirage Meble – na górę strony">
-            <img src="img/logo-mirage-jasne.png" alt="Mirage Meble" class="h-24 w-auto" width="918" height="592" loading="lazy" />
-          </a>
-          <p class="mt-5 max-w-sm text-sm leading-relaxed">Meble na wymiar klasy premium. Kuchnie, szafy i kompleksowe zabudowy dla klientów prywatnych i firm wykończeniowych.</p>
+  <!-- ========================= STOPKA ========================= -->
+  <footer>
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <img src="img/logo-mirage-jasne.png" alt="Mirage Meble" width="918" height="592" loading="lazy" />
+          <p>Meble na wymiar klasy premium. Kuchnie, szafy i kompleksowe zabudowy dla klientów prywatnych i firm wykończeniowych.</p>
         </div>
         <div>
-          <h4 class="text-cream-100 text-xs font-semibold tracking-[0.2em] uppercase mb-5">Nawigacja</h4>
-          <ul class="space-y-3 text-sm">
-            <li><a href="#o-nas" class="hover:text-copper-400 transition">O nas</a></li>
-            <li><a href="#oferta" class="hover:text-copper-400 transition">Oferta</a></li>
-            <li><a href="#realizacje" class="hover:text-copper-400 transition">Realizacje</a></li>
-            <li><a href="#opinie" class="hover:text-copper-400 transition">Opinie</a></li>
-            <li><a href="#kontakt" class="hover:text-copper-400 transition">Kontakt</a></li>
-          </ul>
+          <h4>Nawigacja</h4>
+          <ul><li><a href="#o-nas">O nas</a></li><li><a href="#oferta">Oferta</a></li><li><a href="#proces">Jak pracujemy</a></li><li><a href="#realizacje">Realizacje</a></li><li><a href="#opinie">Opinie</a></li><li><a href="#faq">FAQ</a></li></ul>
         </div>
         <div>
-          <h4 class="text-cream-100 text-xs font-semibold tracking-[0.2em] uppercase mb-5">Oferta</h4>
-          <ul class="space-y-3 text-sm">
-            <li>Meble kuchenne</li>
-            <li>Szafy i garderoby</li>
-            <li>Zabudowy, salon i biuro</li>
-            <li>Realizacje pod klucz</li>
+          <h4>Oferta</h4>
+          <ul><li><a href="#oferta">Meble kuchenne</a></li><li><a href="#oferta">Szafy i garderoby</a></li><li><a href="#oferta">Zabudowy, salon i biuro</a></li><li><a href="#oferta">Realizacje pod klucz</a></li></ul>
+        </div>
+        <div>
+          <h4>Kontakt</h4>
+          <ul>
+            <li><a href="tel:+48883000798">+48 883 000 798</a></li>
+            <li><a href="mailto:meble.mirage24@gmail.com">meble.mirage24@gmail.com</a></li>
+            <li>ul. Jesienna 87/89, Częstochowa</li>
+            <li><a href="https://www.facebook.com/share/1EE3BahG1x/" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/miragemeble/" target="_blank" rel="noopener">Instagram</a></li>
           </ul>
         </div>
       </div>
-      <div class="flex flex-col sm:flex-row justify-between gap-4 pt-8 text-xs">
-        <p>&copy; <span id="year"></span> Mirage Meble sp. z o.o. Wszelkie prawa zastrzeżone.</p>
-        <p>NIP: 573-293-77-72 · KRS: 0000991681 · ul. Jesienna 87/89, Częstochowa</p>
+      <div class="foot-big" aria-hidden="true">MIRAGE MEBLE</div>
+      <div class="foot-bottom">
+        <span>&copy; <span id="year">2026</span> Mirage Meble sp. z o.o. Wszelkie prawa zastrzeżone.</span>
+        <span>NIP: 573-293-77-72 · KRS: 0000991681 · ul. Jesienna 87/89, Częstochowa</span>
       </div>
     </div>
   </footer>
 
-  <!-- Przycisk do góry -->
-  <a href="#home" id="toTop" class="fixed bottom-6 right-6 z-40 w-12 h-12 rounded-full btn-copper text-white flex items-center justify-center opacity-0 translate-y-4 pointer-events-none shadow-lg" aria-label="Wróć na górę">
-    <i class="fa-solid fa-arrow-up"></i>
-  </a>
-
-  <!-- Toast -->
-  <div id="toast" class="fixed bottom-6 left-1/2 z-[70] -translate-x-1/2 translate-y-6 opacity-0 pointer-events-none bg-cream-100 text-forest-800 px-6 py-4 rounded-sm shadow-2xl flex items-center gap-3 text-sm font-medium max-w-[90vw]" role="status" aria-live="polite">
-    <i class="fa-solid fa-circle-check text-copper-500 text-lg"></i><span id="toastMsg"></span>
+  <!-- Przyciski pływające -->
+  <div class="fab">
+    <button class="f-top" id="toTop" aria-label="Przewiń do góry"><svg class="ico"><use href="#i-up"/></svg></button>
+    <a class="f-wa" href="https://wa.me/48883000798" target="_blank" rel="noopener" aria-label="Napisz na WhatsApp"><svg class="ico" style="width:24px;height:24px"><use href="#i-wa"/></svg></a>
+    <a class="f-call" href="tel:+48883000798" aria-label="Zadzwoń"><svg class="ico"><use href="#i-phone"/></svg></a>
   </div>
 
   <script>
-    (function () {
-      'use strict';
+  (function () {
+    'use strict';
+    document.body.classList.remove('no-js');
+    document.getElementById('year').textContent = new Date().getFullYear();
 
-      /* ---------- Rok w stopce ---------- */
-      document.getElementById('year').textContent = new Date().getFullYear();
+    /* Nawigacja: obramowanie po przewinięciu + przycisk do góry */
+    var nav = document.getElementById('nav');
+    var toTop = document.getElementById('toTop');
+    function onScroll() {
+      var y = window.scrollY;
+      nav.classList.toggle('scrolled', y > 10);
+      toTop.classList.toggle('show', y > 800);
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+    toTop.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
 
-      /* ---------- Nawigacja: tło po przewinięciu + przycisk do góry ---------- */
-      const navbar = document.getElementById('navbar');
-      const toTop = document.getElementById('toTop');
-      const onScroll = () => {
-        const y = window.scrollY;
-        navbar.classList.toggle('scrolled', y > 60);
-        toTop.classList.toggle('show', y > 700);
-      };
-      window.addEventListener('scroll', onScroll, { passive: true });
-      onScroll();
+    /* Menu mobilne */
+    var burger = document.getElementById('burger');
+    var menu = document.getElementById('mobileMenu');
+    function setMenu(open) {
+      menu.classList.toggle('open', open);
+      menu.setAttribute('aria-hidden', String(!open));
+      burger.setAttribute('aria-expanded', String(open));
+      burger.setAttribute('aria-label', open ? 'Zamknij menu' : 'Otwórz menu');
+      document.body.style.overflow = open ? 'hidden' : '';
+    }
+    burger.addEventListener('click', function () { setMenu(!menu.classList.contains('open')); });
+    menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+    window.addEventListener('resize', function () { if (window.innerWidth > 1080) setMenu(false); });
 
-      /* ---------- Menu mobilne ---------- */
-      const burger = document.getElementById('burger');
-      const mobileMenu = document.getElementById('mobileMenu');
-      const toggleMenu = (open) => {
-        const isOpen = open ?? !mobileMenu.classList.contains('open');
-        mobileMenu.classList.toggle('open', isOpen);
-        burger.classList.toggle('open', isOpen);
-        burger.setAttribute('aria-expanded', String(isOpen));
-        burger.setAttribute('aria-label', isOpen ? 'Zamknij menu' : 'Otwórz menu');
-        document.body.style.overflow = isOpen ? 'hidden' : '';
-      };
-      burger.addEventListener('click', () => toggleMenu());
-      document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => toggleMenu(false)));
-
-      /* ---------- Aktywny link w menu ---------- */
-      const sections = document.querySelectorAll('main section[id]');
-      const navLinks = document.querySelectorAll('.nav-link');
-      const spy = new IntersectionObserver((entries) => {
-        entries.forEach(e => {
+    /* Aktywny link w menu */
+    var links = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+    var sections = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+    if ('IntersectionObserver' in window) {
+      var spy = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
           if (e.isIntersecting) {
-            navLinks.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
+            links.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id); });
           }
         });
       }, { rootMargin: '-45% 0px -50% 0px' });
-      sections.forEach(s => spy.observe(s));
+      sections.forEach(function (s) { if (s) spy.observe(s); });
 
-      /* ---------- Animacje przy przewijaniu ---------- */
-      const revealObs = new IntersectionObserver((entries) => {
-        entries.forEach(e => {
-          if (e.isIntersecting) { e.target.classList.add('visible'); revealObs.unobserve(e.target); }
-        });
-      }, { threshold: 0.12 });
-      document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+      /* Animacje przy przewijaniu */
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+    } else {
+      document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
+    }
 
-      /* ---------- Liczniki ---------- */
-      const counterObs = new IntersectionObserver((entries) => {
-        entries.forEach(e => {
-          if (!e.isIntersecting) return;
-          const el = e.target, target = +el.dataset.count, dur = 1800, start = performance.now();
-          const tick = (now) => {
-            const p = Math.min((now - start) / dur, 1);
-            el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
-            if (p < 1) requestAnimationFrame(tick);
-          };
-          requestAnimationFrame(tick);
-          counterObs.unobserve(el);
-        });
-      }, { threshold: 0.6 });
-      document.querySelectorAll('[data-count]').forEach(el => counterObs.observe(el));
+    /* Zapasowe tło, gdy zdjęcie się nie wczyta */
+    document.querySelectorAll('img').forEach(function (img) {
+      img.addEventListener('error', function () { img.style.visibility = 'hidden'; }, { once: true });
+    });
 
-      /* ---------- Fallback dla niewczytanych zdjęć ---------- */
-      document.querySelectorAll('img').forEach(img => {
-        img.addEventListener('error', () => { img.classList.add('img-fallback'); img.removeAttribute('src'); }, { once: true });
+    /* Realizacje: filtry */
+    var gallery = document.getElementById('gallery');
+    var items = Array.prototype.slice.call(gallery.querySelectorAll('.g-item'));
+    document.querySelectorAll('.filter-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var f = btn.dataset.filter;
+        document.querySelectorAll('.filter-btn').forEach(function (b) { b.classList.toggle('active', b === btn); });
+        gallery.classList.toggle('filtered', f !== 'all');
+        items.forEach(function (it) { it.classList.toggle('hide', f !== 'all' && it.dataset.cat !== f); });
       });
+    });
 
-      /* ---------- Filtrowanie portfolio ---------- */
-      const filterBtns = document.querySelectorAll('.filter-btn');
-      const items = [...document.querySelectorAll('.portfolio-item')];
-      filterBtns.forEach(btn => btn.addEventListener('click', () => {
-        filterBtns.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        const f = btn.dataset.filter;
-        items.forEach(it => it.classList.toggle('hide', f !== 'all' && it.dataset.category !== f));
-      }));
+    /* Lightbox */
+    var lb = document.getElementById('lightbox'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+    var current = 0, lastFocus = null;
+    function visible() { return items.filter(function (it) { return !it.classList.contains('hide'); }); }
+    function show(i) {
+      var list = visible(); current = (i + list.length) % list.length;
+      var img = list[current].querySelector('img');
+      lbImg.src = img.src.replace(/w=\d+/, 'w=1800'); lbImg.alt = img.alt; lbCap.textContent = img.alt;
+    }
+    function openLb(item) { lastFocus = item; show(visible().indexOf(item)); lb.classList.add('open'); document.body.style.overflow = 'hidden'; document.getElementById('lbClose').focus(); }
+    function closeLb() { lb.classList.remove('open'); document.body.style.overflow = ''; if (lastFocus) lastFocus.focus(); }
+    items.forEach(function (it) { it.addEventListener('click', function () { openLb(it); }); });
+    document.getElementById('lbClose').addEventListener('click', closeLb);
+    document.getElementById('lbPrev').addEventListener('click', function () { show(current - 1); });
+    document.getElementById('lbNext').addEventListener('click', function () { show(current + 1); });
+    lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') { if (lb.classList.contains('open')) closeLb(); if (menu.classList.contains('open')) setMenu(false); }
+      if (!lb.classList.contains('open')) return;
+      if (e.key === 'ArrowLeft') show(current - 1);
+      if (e.key === 'ArrowRight') show(current + 1);
+    });
 
-      /* ---------- Lightbox ---------- */
-      const lb = document.getElementById('lightbox');
-      const lbImg = document.getElementById('lbImg');
-      const lbCap = document.getElementById('lbCaption');
-      let current = 0;
-      const visibleItems = () => items.filter(i => !i.classList.contains('hide'));
-      const show = (idx) => {
-        const list = visibleItems();
-        current = (idx + list.length) % list.length;
-        const img = list[current].querySelector('img');
-        lbImg.src = (img.currentSrc || img.src || '').replace(/w=\d+/, 'w=1800');
-        lbImg.alt = img.alt;
-        lbCap.textContent = list[current].querySelector('h3').textContent;
-      };
-      const openLb = (item) => { show(visibleItems().indexOf(item)); lb.classList.add('open'); document.body.style.overflow = 'hidden'; document.getElementById('lbClose').focus(); };
-      const closeLb = () => { lb.classList.remove('open'); document.body.style.overflow = ''; };
-      items.forEach(it => {
-        it.addEventListener('click', () => openLb(it));
-        it.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLb(it); } });
-      });
-      document.getElementById('lbClose').addEventListener('click', closeLb);
-      document.getElementById('lbPrev').addEventListener('click', (e) => { e.stopPropagation(); show(current - 1); });
-      document.getElementById('lbNext').addEventListener('click', (e) => { e.stopPropagation(); show(current + 1); });
-      lb.addEventListener('click', (e) => { if (e.target === lb) closeLb(); });
-      document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') { if (lb.classList.contains('open')) closeLb(); if (mobileMenu.classList.contains('open')) toggleMenu(false); }
-        if (!lb.classList.contains('open')) return;
-        if (e.key === 'ArrowLeft') show(current - 1);
-        if (e.key === 'ArrowRight') show(current + 1);
-      });
+    /* Przyciski oferty i B2B ustawiają usługę w formularzu */
+    var service = document.getElementById('service');
+    document.querySelectorAll('[data-service]').forEach(function (a) {
+      a.addEventListener('click', function () { service.value = a.dataset.service; });
+    });
+    document.getElementById('b2bBtn').addEventListener('click', function () {
+      service.value = 'Współpraca B2B';
+      document.querySelector('input[name="typ_klienta"][value="Firma / B2B"]').checked = true;
+    });
 
-      /* ---------- Oznaczenia źródeł opinii (Google / Oferteo) ---------- */
-      const badges = {
-        google: '<span class="inline-flex items-center gap-1.5 text-[11px] font-semibold text-ink/60"><svg class="w-4 h-4" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>Google</span>',
-        oferteo: '<span class="inline-flex items-center gap-1.5 text-[11px] font-semibold text-ink/60"><span class="w-4 h-4 rounded-full bg-[#F28C28] text-white text-[9px] font-bold flex items-center justify-center">O</span>Oferteo</span>'
-      };
-      document.querySelectorAll('.review-card').forEach(card => {
-        const b = card.querySelector('.source-badge');
-        if (b) b.innerHTML = badges[card.dataset.source] || '';
-      });
+    /* Formularz: walidacja i wysyłka */
+    var form = document.getElementById('contactForm');
+    var statusBox = document.getElementById('formStatus');
+    var submitBtn = document.getElementById('submitBtn');
+    var rules = {
+      name: function (v) { return v.trim().length >= 2; },
+      phone: function (v) { return v.trim() === '' || /^[+\d][\d\s()-]{6,}$/.test(v.trim()); },
+      email: function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()); },
+      service: function (v) { return !!v; },
+      message: function (v) { return v.trim().length >= 10; }
+    };
+    function check(id) {
+      var el = document.getElementById(id);
+      var ok = rules[id](el.value || '');
+      el.closest('.field').classList.toggle('invalid', !ok);
+      return ok;
+    }
+    Object.keys(rules).forEach(function (id) {
+      var el = document.getElementById(id);
+      el.addEventListener('blur', function () { if (el.value) check(id); });
+      el.addEventListener('input', function () { if (el.closest('.field').classList.contains('invalid')) check(id); });
+      el.addEventListener('change', function () { check(id); });
+    });
+    var consent = document.getElementById('consent');
+    consent.addEventListener('change', function () { document.getElementById('consentWrap').classList.toggle('invalid', !consent.checked); });
 
-      /* ---------- Przekazanie wybranej usługi do formularza ---------- */
-      const serviceSelect = document.getElementById('service');
-      document.querySelectorAll('.service-link').forEach(link => link.addEventListener('click', () => {
-        const val = link.dataset.service;
-        [...serviceSelect.options].forEach(o => { if (o.text === val) serviceSelect.value = o.value || o.text; });
-        if (val === 'Współpraca B2B') {
-          document.querySelector('input[name="typ_klienta"][value="Firma / B2B"]').checked = true;
-        }
-      }));
+    function setStatus(type, text) { statusBox.className = 'form-status ' + type; statusBox.textContent = text; }
 
-      /* ---------- Toast ---------- */
-      const toast = document.getElementById('toast');
-      const showToast = (msg) => {
-        document.getElementById('toastMsg').textContent = msg;
-        toast.classList.add('show');
-        setTimeout(() => toast.classList.remove('show'), 5000);
-      };
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var valid = Object.keys(rules).map(check).every(Boolean);
+      document.getElementById('consentWrap').classList.toggle('invalid', !consent.checked);
+      if (!valid || !consent.checked) {
+        setStatus('bad', 'Uzupełnij zaznaczone pola, aby wysłać zapytanie.');
+        var firstBad = form.querySelector('.field.invalid input, .field.invalid select, .field.invalid textarea') || consent;
+        firstBad.focus();
+        return;
+      }
+      if (form.querySelector('[name="_honey"]').value) return;
 
-      /* ---------- Formularz kontaktowy ---------- */
-      const form = document.getElementById('contactForm');
-      const submitBtn = document.getElementById('submitBtn');
-      const CONTACT_EMAIL = 'meble.mirage24@gmail.com';
-      const validators = {
-        name: v => v.trim().length >= 2,
-        email: v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()),
-        phone: v => v.trim() === '' || /^[+\d\s()-]{9,}$/.test(v.trim()),
-        service: v => v !== '',
-        message: v => v.trim().length >= 10
-      };
-      const validateField = (id) => {
-        const el = document.getElementById(id);
-        const ok = validators[id](el.value);
-        el.closest('.field').classList.toggle('invalid', !ok);
-        el.setAttribute('aria-invalid', String(!ok));
-        return ok;
-      };
-      Object.keys(validators).forEach(id => {
-        const el = document.getElementById(id);
-        el.addEventListener('blur', () => validateField(id));
-        el.addEventListener('input', () => { if (el.closest('.field').classList.contains('invalid')) validateField(id); });
-        el.addEventListener('change', () => validateField(id));
-      });
-      const consent = document.getElementById('consent');
-      const consentError = document.getElementById('consentError');
-      consent.addEventListener('change', () => consentError.classList.toggle('hidden', consent.checked));
+      var data = new FormData(form);
+      data.append('_subject', 'Zapytanie ze strony – ' + data.get('usluga') + ' (' + data.get('typ_klienta') + ')');
+      submitBtn.disabled = true; submitBtn.firstChild.textContent = 'Wysyłanie…';
 
-      form.addEventListener('submit', async (e) => {
-        e.preventDefault();
-        const results = Object.keys(validators).map(validateField);
-        const consentOk = consent.checked;
-        consentError.classList.toggle('hidden', consentOk);
-        if (results.includes(false) || !consentOk) {
-          const firstInvalid = form.querySelector('.invalid input, .invalid textarea, .invalid select') || consent;
-          firstInvalid.focus();
-          return;
-        }
-
-        const data = new FormData(form);
-        data.append('_subject', 'Zapytanie ze strony – ' + data.get('usluga') + ' (' + data.get('typ_klienta') + ')');
-        data.append('_replyto', data.get('email'));
-
-        const openMail = () => {
-          const body = [
-            'Typ klienta: ' + data.get('typ_klienta'),
-            'Imię i nazwisko: ' + data.get('imie'),
-            'Telefon: ' + (data.get('telefon') || '-'),
-            'E-mail: ' + data.get('email'),
-            'Usługa: ' + data.get('usluga'),
-            '',
-            data.get('wiadomosc')
-          ].join('\n');
-          window.location.href = 'mailto:' + CONTACT_EMAIL +
-            '?subject=' + encodeURIComponent('Zapytanie ze strony – ' + data.get('usluga')) +
-            '&body=' + encodeURIComponent(body);
-        };
-
-        submitBtn.disabled = true;
-        submitBtn.innerHTML = '<i class="fa-solid fa-circle-notch fa-spin"></i> <span>Wysyłanie…</span>';
-        try {
-          const res = await fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' } });
-          const json = await res.json().catch(() => ({}));
-          if (!res.ok || String(json.success) !== 'true') throw new Error(json.message || ('HTTP ' + res.status));
+      fetch(form.action, { method: 'POST', body: data, headers: { 'Accept': 'application/json' } })
+        .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+        .then(function () {
           form.reset();
-          form.querySelectorAll('.field').forEach(f => f.classList.remove('invalid'));
-          showToast('Dziękujemy! Odezwiemy się najszybciej, jak to możliwe.');
-        } catch (err) {
-          showToast('Otwieramy Twój program pocztowy – wystarczy kliknąć „Wyślij”.');
-          openMail();
-        } finally {
-          submitBtn.disabled = false;
-          submitBtn.innerHTML = '<span>Wyślij zapytanie</span> <i class="fa-solid fa-paper-plane"></i>';
-        }
-      });
-    })();
+          setStatus('ok', 'Dziękujemy! Zapytanie zostało wysłane – odezwiemy się najszybciej, jak to możliwe.');
+        })
+        .catch(function () {
+          var body = 'Typ klienta: ' + data.get('typ_klienta') + '\nImię i nazwisko: ' + data.get('imie') + '\nTelefon: ' + (data.get('telefon') || '-') +
+            '\nE-mail: ' + data.get('email') + '\nUsługa: ' + data.get('usluga') + '\n\n' + data.get('wiadomosc');
+          window.location.href = 'mailto:meble.mirage24@gmail.com?subject=' + encodeURIComponent('Zapytanie ze strony – ' + data.get('usluga')) + '&body=' + encodeURIComponent(body);
+          setStatus('bad', 'Nie udało się wysłać formularza – otworzyliśmy program pocztowy z gotową wiadomością. Możesz też zadzwonić: +48 883 000 798.');
+        })
+        .finally(function () { submitBtn.disabled = false; submitBtn.firstChild.textContent = 'Wyślij zapytanie'; });
+    });
+  })();
   </script>
 </body>
 </html>

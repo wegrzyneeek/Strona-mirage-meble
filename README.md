@@ -1,6 +1,8 @@
 # Mirage Meble – strona internetowa
 
-Statyczna strona one-page (HTML + Tailwind CSS przez CDN + Font Awesome + Vanilla JS), gotowa do hostowania na GitHub Pages.
+Statyczna strona one-page w jasnym, minimalistycznym stylu (len, czerń, dąb, szałwiowa zieleń). Czysty HTML + CSS + Vanilla JS, bez zewnętrznych bibliotek (poza fontami Google), gotowa do hostowania na GitHub Pages.
+
+Sekcje: start, o nas, oferta, jak pracujemy, realizacje (filtry + podgląd zdjęć), współpraca B2B, opinie, FAQ, kontakt z formularzem i mapą.
 
 ## Publikacja na GitHub Pages
 1. Repozytorium → **Settings → Pages**.
@@ -15,21 +17,22 @@ Statyczna strona one-page (HTML + Tailwind CSS przez CDN + Font Awesome + Vanill
 ## Materiały marki (folder `img/`)
 | Plik | Zastosowanie |
 |---|---|
-| `logo-znak-jasny.png`, `logo-napis-jasny.png` | logo w nawigacji (przezroczyste tło) |
+| `logo-poziome-ciemne.png` | poziome logo w nawigacji (jasne tło) |
+| `logo-znak-jasny.png`, `logo-napis-jasny.png` | części loga na ciemne tła (nieużywane) |
 | `logo-mirage-jasne.png` | pełne logo na ciemne tła (stopka) |
 | `logo-mirage-ciemne.png` | pełne logo na jasne tła |
 | `logo-mirage-zielone.jpg`, `mirage-plakat.jpg` | oryginały (social media, podgląd linku) |
 | `kuchnia-mirage.jpg` | kadr kuchni z plakatu – tło sekcji głównej |
 | `favicon.png` | ikona karty przeglądarki |
 
-## Paleta (pobrana z logo i plakatu)
+## Paleta
 | Rola | HEX |
 |---|---|
-| Najgłębsza zieleń (tło logo, sekcja główna) | `#0B231C` |
-| Butelkowa zieleń (kolor główny) | `#0F2A21` |
-| Kremowa biel (napis logo, tło) | `#F3EFE7` |
-| Miedź z logo (akcent, przyciski) | `#C68760` |
-| Ciemna miedź (tekst na kremowym tle) | `#A06B47` |
-| Grafit (tekst) | `#1E2421` |
+| Len – tło strony | `#F4F1EC` |
+| Jasny papier – karty | `#FBFAF7` |
+| Piasek – sekcje akcentowe | `#E9E3D8` |
+| Czerń z logo – tekst, przyciski | `#171715` |
+| Dąb / orzech z logo – akcent | `#A9733F` |
+| Głęboka zieleń – ciemne sekcje | `#26332C` |
 
-Fonty: **Cormorant Garamond** (nagłówki, jak na plakacie) + **Montserrat** (tekst, geometryczny jak napis w logo).
+Fonty: **Manrope** (nagłówki i tekst) + **Instrument Serif** kursywą (wyróżnione słowa).
