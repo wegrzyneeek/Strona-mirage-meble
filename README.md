@@ -1,38 +1,45 @@
 # Mirage Meble – strona internetowa
 
-Statyczna strona one-page w jasnym, minimalistycznym stylu (len, czerń, dąb, szałwiowa zieleń). Czysty HTML + CSS + Vanilla JS, bez zewnętrznych bibliotek (poza fontami Google), gotowa do hostowania na GitHub Pages.
+Statyczna strona one-page stolarni mebli na wymiar. Czysty HTML + CSS + Vanilla JS (bez zewnętrznych bibliotek, poza fontami Google), gotowa do hostowania na GitHub Pages.
 
-Sekcje: start, o nas, oferta, jak pracujemy, realizacje (filtry + podgląd zdjęć), współpraca B2B, opinie, FAQ, kontakt z formularzem i mapą.
+Sekcje: start z interaktywnym próbnikiem dekorów (rysunek kuchni zmienia kolor frontów i blatu), marki płyt i okuć, meble (kuchnie, szafy, garderoby, zabudowy RTV, łazienki, przedpokój i biuro), materiały (przekrój płyty, lakier, akryl, fornir, blaty, okucia), jak pracujemy, realizacje (galeria + podgląd), opinie i B2B, pytania, kontakt z formularzem.
 
 ## Publikacja na GitHub Pages
 1. Repozytorium → **Settings → Pages**.
-2. *Source*: **Deploy from a branch**, gałąź `main`, folder `/ (root)` → **Save**.
+2. *Source*: **Deploy from a branch**, wybierz gałąź ze stroną, folder `/ (root)` → **Save**.
 3. Po ok. minucie strona będzie dostępna pod adresem `https://<użytkownik>.github.io/<repozytorium>/`.
 
-## Co uzupełnić przed startem
-- **Formularz** – działa przez FormSubmit.co bez zakładania konta. Po pierwszym wysłanym zgłoszeniu na skrzynkę meble.mirage24@gmail.com przyjdzie e-mail „Action Required: Activate FormSubmit” – kliknij przycisk aktywacji jeden raz.
-- **Zdjęcia realizacji** – dodaj pliki do folderu `img/` i podmień adresy `src` w sekcji `#realizacje`.
-- **Opinie** – sekcja pokazuje ocenę z Oferteo (5,0 / 24 opinie). Można dodać karty z prawdziwymi opiniami klientów.
+## Jak dodać zdjęcia realizacji
+1. Wgraj zdjęcia (JPG, najlepiej ok. 1600 px szerokości) do folderu `img/realizacje/`.
+2. W pliku `index.html` znajdź na dole listę `const realizacje = [ ... ]` i dopisz wiersz na każde zdjęcie:
+   ```js
+   { src: 'img/realizacje/kuchnia-1.jpg', title: 'Kuchnia z wyspą, fronty lakierowane', cat: 'Kuchnie' },
+   ```
+   Filtry (Kuchnie, Szafy i garderoby…) tworzą się same z pola `cat`.
+
+## Jak podmienić rysunki w sekcji „Meble” na zdjęcia
+W każdej karcie `.cat-pic` dopisz `<img src="img/realizacje/plik.jpg" alt="opis">` – zdjęcie przykryje rysunek.
+
+## Formularz
+Działa przez FormSubmit.co bez zakładania konta. Po pierwszym wysłanym zgłoszeniu na skrzynkę meble.mirage24@gmail.com przyjdzie e-mail „Action Required: Activate FormSubmit” – kliknij przycisk aktywacji jeden raz. Wybrany w próbniku dekor dochodzi w zgłoszeniu jako pole „wybrany_dekor”.
 
 ## Materiały marki (folder `img/`)
 | Plik | Zastosowanie |
 |---|---|
 | `logo-poziome-ciemne.png` | poziome logo w nawigacji (jasne tło) |
-| `logo-znak-jasny.png`, `logo-napis-jasny.png` | części loga na ciemne tła (nieużywane) |
 | `logo-mirage-jasne.png` | pełne logo na ciemne tła (stopka) |
 | `logo-mirage-ciemne.png` | pełne logo na jasne tła |
+| `logo-znak-jasny.png`, `logo-napis-jasny.png` | części loga na ciemne tła |
 | `logo-mirage-zielone.jpg`, `mirage-plakat.jpg` | oryginały (social media, podgląd linku) |
-| `kuchnia-mirage.jpg` | kadr kuchni z plakatu – tło sekcji głównej |
+| `kuchnia-mirage.jpg` | pierwsze zdjęcie w realizacjach |
 | `favicon.png` | ikona karty przeglądarki |
 
 ## Paleta
 | Rola | HEX |
 |---|---|
-| Len – tło strony | `#F4F1EC` |
-| Jasny papier – karty | `#FBFAF7` |
-| Piasek – sekcje akcentowe | `#E9E3D8` |
-| Czerń z logo – tekst, przyciski | `#171715` |
-| Dąb / orzech z logo – akcent | `#A9733F` |
-| Głęboka zieleń – ciemne sekcje | `#26332C` |
+| Ciepła biel – tło | `#FAF8F5` |
+| Grafit z logo – tekst, ciemne sekcje | `#1D1D1B` / `#232321` |
+| Dąb z logo – akcent | `#B07A45` |
+| Ściana / piasek | `#F1EDE6` |
 
-Fonty: **Manrope** (nagłówki i tekst) + **Instrument Serif** kursywą (wyróżnione słowa).
+Fonty: **Jost** (nagłówki, geometryczny jak napis w logo) + **DM Sans** (tekst).
